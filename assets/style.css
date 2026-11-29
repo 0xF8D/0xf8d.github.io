@@ -112,9 +112,9 @@ section{padding:110px 0}
 
 /* bento */
 .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-.app{grid-column:span 6;display:grid;grid-template-columns:1fr 1fr;min-height:420px}
+.app{grid-column:span 2;display:flex;flex-direction:column}
 .app.half{grid-column:span 3;grid-template-columns:1fr;min-height:0}
-.app .txt{padding:36px;display:flex;flex-direction:column;gap:16px;z-index:1}
+.app .txt{padding:26px;display:flex;flex-direction:column;gap:14px;z-index:1;flex:1}
 .app .head{display:flex;gap:14px;align-items:center}
 .app .head img{width:54px;height:54px;border-radius:14px;box-shadow:0 8px 24px #000}
 .app h3{font-size:30px;font-weight:700;letter-spacing:-.03em;line-height:1}
@@ -125,13 +125,13 @@ section{padding:110px 0}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-family:var(--mono);font-size:11.5px;color:var(--t2);background:#ffffff08;border:1px solid var(--line);border-radius:8px;padding:4px 9px}
 .app .act{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
-.app .vis{position:relative;display:flex;justify-content:center;align-items:flex-start;gap:14px;padding:34px 20px 0;overflow:hidden;min-height:300px;max-height:560px}
+.app .vis{position:relative;display:flex;justify-content:center;align-items:flex-start;padding:30px 20px 0;overflow:hidden;height:380px;border-bottom:1px solid var(--line);flex:none}
 .app .vis:before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:var(--c,#7c5cff);filter:blur(90px);opacity:.08;bottom:-30%}
-.app .vis img{width:min(280px,70%);border-radius:34px;box-shadow:0 0 0 6px #141416,0 0 0 7px #ffffff1a,0 30px 60px #000;transform:translateY(30px) rotate(-2deg);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.app .vis img{width:min(240px,72%);border-radius:34px;box-shadow:0 0 0 6px #141416,0 0 0 7px #ffffff1a,0 30px 60px #000;transform:translateY(30px) rotate(-2deg);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .app:hover .vis img{transform:translateY(10px) rotate(0)}
 .app.half .vis{min-height:300px;max-height:460px}
 .app.half .vis img{width:min(260px,78%)}
-@media(max-width:900px){.app,.app.half{grid-column:span 6;grid-template-columns:1fr}}
+@media(max-width:900px){.app{grid-column:span 6}}
 
 .mini{grid-column:span 2;padding:28px;display:flex;flex-direction:column;gap:10px;min-height:200px}
 .mini .n{font-size:56px;font-weight:700;letter-spacing:-.05em;line-height:1}
@@ -209,3 +209,6 @@ footer a:hover{color:var(--t1)}
 
 /* phones in work cards on small screens */
 @media(max-width:520px){.app .vis{padding:24px 14px 0;min-height:240px}.app .vis img,.app.half .vis img{width:78%}.mini .n{font-size:46px}}
+
+.btn.off{opacity:.5;cursor:not-allowed;pointer-events:none}
+.soon{position:absolute;top:16px;left:16px;z-index:2;font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:#000;background:var(--a2);border-radius:999px;padding:5px 10px}
