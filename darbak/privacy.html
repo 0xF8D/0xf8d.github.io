@@ -78,7 +78,7 @@ const ph=document.querySelector('.phones');
 if(ph&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{const x=(e.clientX/innerWidth-.5)*16,y=(e.clientY/innerHeight-.5)*-10;ph.style.transform=`rotateY(${x}deg) rotateX(${y}deg)`})}
 document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count,d=el.dataset.dec|0,suf=el.dataset.suf||'';new IntersectionObserver((en,o)=>{if(!en[0].isIntersecting)return;o.disconnect();let s=null;const step=ts=>{s=s||ts;const p=Math.min((ts-s)/1400,1),v=t*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}).observe(el)});
 const term=document.getElementById('type');
-if(term){const L=[['whoami','0xF8D · iOS developer &amp; security student'],['ls ./apps','<span class="m">darbak/  salati/  baloot/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
+if(term){const L=[['whoami','0xF8D · cybersecurity specialist &amp; iOS developer'],['ls ./apps','<span class="m">darbak/  salati/  baloot/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
  const P='<span class="p">~</span> ',NL=String.fromCharCode(10);let done='',i=0;
  const typeLine=()=>{if(i>=L.length){term.innerHTML=done+P+'<span class="cursor"></span>';return}
   const [c,r]=L[i++];let k=0;
