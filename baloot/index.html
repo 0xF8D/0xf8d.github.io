@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baloot — The classic Saudi card-game score keeper, designed with care.</title>
+<meta name="description" content="The classic Saudi card-game score keeper, designed with care.">
+<meta property="og:title" content="Baloot — The classic Saudi card-game score keeper, designed with care.">
+<meta property="og:description" content="The classic Saudi card-game score keeper, designed with care.">
+<meta property="og:image" content="https://0xf8d.com/assets/img/baloot-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="bg"><div class="dots"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<nav><a class="logo" href="../index.html"><span class="sq">0x</span>0xF8D</a>
+<ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#experience">Experience</a></li></ul>
+<a class="btn w sm" href="../index.html#contact">Let's talk</a></nav>
+
+<main class="page"><a class="back" href="../index.html#work">← All work</a>
+<div class="ah"><img src="../assets/img/baloot.png" alt=""><div><h1>Baloot<span>بلوت</span></h1><p>The classic Saudi card-game score keeper, designed with care.</p></div></div>
+<div class="gc shots" style="--c:#7c5cff"><img src="../assets/shots/baloot-1.webp" alt=""><img src="../assets/shots/baloot-2.webp" alt=""></div>
+<div class="prose"><p style="font-size:18px;color:var(--t1)">Fast score tracking for Baloot with project rules, automatic totals and a set of hand-crafted Saudi-inspired themes. Built with my partner Voidenns.</p></div>
+<div class="tags" style="margin-top:22px"><span>SwiftUI</span><span>Custom typography</span><span>Theming</span><span>Offline</span></div>
+<div class="cta"><a class="btn w" href="https://github.com/0xF8D/Baloot/releases/download/latest/Baloot.ipa">Download ↗</a><a class="btn g" href="privacy.html">Privacy</a><a class="btn g" href="support.html">Support</a><a class="btn g" href="https://github.com/0xF8D/Baloot">Source ↗</a></div>
+<p class="mono" style="margin-top:22px;color:var(--t3);font-size:13px">iOS 16+ · iPhone &amp; iPad · App Store soon</p>
+</main><footer><div class="wrap"><span>© 2026 0xF8D · Saudi Made 🇸🇦</span><span><a href="https://github.com/0xF8D">GitHub</a> · <a href="mailto:hello@0xf8d.com">hello@0xf8d.com</a></span></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.gc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+const ph=document.querySelector('.phones');
+if(ph&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{const x=(e.clientX/innerWidth-.5)*16,y=(e.clientY/innerHeight-.5)*-10;ph.style.transform=`rotateY(${x}deg) rotateX(${y}deg)`})}
+document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count,d=el.dataset.dec|0,suf=el.dataset.suf||'';new IntersectionObserver((en,o)=>{if(!en[0].isIntersecting)return;o.disconnect();let s=null;const step=ts=>{s=s||ts;const p=Math.min((ts-s)/1400,1),v=t*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}).observe(el)});
+const term=document.getElementById('type');
+if(term){const L=[['whoami','0xF8D · iOS developer &amp; security student'],['ls ./apps','<span class="m">darbak/  salati/  baloot/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
+ const P='<span class="p">~</span> ',NL=String.fromCharCode(10);let done='',i=0;
+ const typeLine=()=>{if(i>=L.length){term.innerHTML=done+P+'<span class="cursor"></span>';return}
+  const [c,r]=L[i++];let k=0;
+  const t=()=>{k++;term.innerHTML=done+P+'<span class="c">'+c.slice(0,k)+'</span><span class="cursor"></span>';
+   if(k<c.length)setTimeout(t,55);else{done+=P+'<span class="c">'+c+'</span>'+NL+r+NL;setTimeout(typeLine,500)}};t()};
+ setTimeout(typeLine,700)}
+function copyMail(b){navigator.clipboard&&navigator.clipboard.writeText('hello@0xf8d.com');b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1600)}
+</script>
+</body></html>

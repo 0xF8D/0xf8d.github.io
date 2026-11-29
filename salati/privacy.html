@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy — Salati</title>
+<meta name="description" content="Privacy for Salati">
+<meta property="og:title" content="Privacy — Salati">
+<meta property="og:description" content="Privacy for Salati">
+<meta property="og:image" content="https://0xf8d.com/assets/img/salati-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="bg"><div class="dots"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<nav><a class="logo" href="../index.html"><span class="sq">0x</span>0xF8D</a>
+<ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#experience">Experience</a></li></ul>
+<a class="btn w sm" href="../index.html#contact">Let's talk</a></nav>
+
+<main class="page"><a class="back" href="index.html">← Salati</a>
+<div class="ah"><img src="../assets/img/salati.png" alt=""><div><h1>Privacy</h1><p>Salati · صلاتي</p></div></div>
+<div class="prose"><p><strong>Last updated:</strong> November 29, 2026</p>
+<p>Salati is a prayer times app by <strong>0xF8D</strong> that works entirely on your device.</p>
+<h2>Location</h2>
+<ul>
+<li>Your location is used only to calculate prayer times and the Qibla direction, <strong>on your device</strong>. It never leaves your phone and is never stored by us.</li>
+<li>When online, iOS may look up your city name from Apple to display it.</li>
+</ul>
+<h2>Stored on your device</h2>
+<ul>
+<li>Settings (iqama times, adhan alerts, manual adjustments), Quran bookmarks and last page, and tasbih counts.</li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li>The app works offline. When online it only checks whether a new version is available. No personal data is sent.</li>
+</ul>
+<h2>Never collected</h2>
+<ul>
+<li>No accounts, email, phone number, ads, tracking or data selling.</li>
+</ul>
+<h2>Contact</h2>
+<p><a href="mailto:support@0xf8d.com">support@0xf8d.com</a></p></div>
+<div class="prose ar"><p><strong>آخر تحديث:</strong> ٢٩ نوفمبر ٢٠٢٦</p>
+<p>صلاتي يستخدم موقعك بس عشان يحسب المواقيت والقبلة داخل جوالك، والموقع ما يطلع من جوالك أبدا. إعداداتك ومحفوظاتك تبقى في جوالك. التطبيق يشتغل بدون نت، ولو فيه نت يشيك بس إذا فيه نسخة جديدة. ما فيه حسابات ولا إعلانات ولا تتبع.</p>
+<p>للتواصل: <a href="mailto:support@0xf8d.com">support@0xf8d.com</a></p></div>
+</main><footer><div class="wrap"><span>© 2026 0xF8D · Saudi Made 🇸🇦</span><span><a href="https://github.com/0xF8D">GitHub</a> · <a href="mailto:hello@0xf8d.com">hello@0xf8d.com</a></span></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.gc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+const ph=document.querySelector('.phones');
+if(ph&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{const x=(e.clientX/innerWidth-.5)*16,y=(e.clientY/innerHeight-.5)*-10;ph.style.transform=`rotateY(${x}deg) rotateX(${y}deg)`})}
+document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count,d=el.dataset.dec|0,suf=el.dataset.suf||'';new IntersectionObserver((en,o)=>{if(!en[0].isIntersecting)return;o.disconnect();let s=null;const step=ts=>{s=s||ts;const p=Math.min((ts-s)/1400,1),v=t*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}).observe(el)});
+const term=document.getElementById('type');
+if(term){const L=[['whoami','0xF8D · iOS developer &amp; security student'],['ls ./apps','<span class="m">darbak/  salati/  baloot/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
+ const P='<span class="p">~</span> ',NL=String.fromCharCode(10);let done='',i=0;
+ const typeLine=()=>{if(i>=L.length){term.innerHTML=done+P+'<span class="cursor"></span>';return}
+  const [c,r]=L[i++];let k=0;
+  const t=()=>{k++;term.innerHTML=done+P+'<span class="c">'+c.slice(0,k)+'</span><span class="cursor"></span>';
+   if(k<c.length)setTimeout(t,55);else{done+=P+'<span class="c">'+c+'</span>'+NL+r+NL;setTimeout(typeLine,500)}};t()};
+ setTimeout(typeLine,700)}
+function copyMail(b){navigator.clipboard&&navigator.clipboard.writeText('hello@0xf8d.com');b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1600)}
+</script>
+</body></html>
