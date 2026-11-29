@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>0xF8D — Cybersecurity & iOS Developer</title>
-<meta name="description" content="Cybersecurity specialist and iOS developer from Saudi Arabia. Building Darbak, Salati and Baloot.">
+<meta name="description" content="Cybersecurity specialist and iOS developer from Saudi Arabia. Building Khatwatak, Salati and Baloot.">
 <meta property="og:title" content="0xF8D — Cybersecurity & iOS Developer">
-<meta property="og:description" content="Cybersecurity specialist and iOS developer from Saudi Arabia. Building Darbak, Salati and Baloot.">
+<meta property="og:description" content="Cybersecurity specialist and iOS developer from Saudi Arabia. Building Khatwatak, Salati and Baloot.">
 <meta property="og:image" content="https://0xf8d.com/assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
@@ -22,7 +22,7 @@
 
 <header class="hero"><div class="wrap"><div class="grid">
 <div>
-<span class="chip rv"><b>SOON</b>Darbak is coming to the App Store</span>
+<span class="chip rv"><b>SOON</b>Khatwatak is coming to the App Store</span>
 <h1 class="rv">Building <span class="grad">secure,</span><br>beautiful<br>iOS apps.</h1>
 <p class="lead rv">I'm <b>0xF8D</b>, a cybersecurity specialist and iOS developer from Saudi Arabia. I design and ship native apps people use every day, and I test them like an attacker would.</p>
 <div class="cta rv"><a class="btn w" href="#work">See my work ↓</a><a class="btn g" href="#contact"><span class="live"></span>Get in touch</a></div>
@@ -30,7 +30,7 @@
 </div>
 <div class="stage rv"><div class="phones">
 <div class="phone"><img src="assets/shots/baloot-real.webp" alt="Baloot"></div>
-<div class="phone"><img src="assets/shots/darbak-real.webp" alt="Darbak"></div>
+<div class="phone"><img src="assets/shots/khatwatak-real.webp" alt="Khatwatak"></div>
 </div></div>
 </div></div></header>
 
@@ -40,10 +40,10 @@
 <div class="sh rv"><div><div class="k">// selected work</div><h2>Apps I <span class="grad">designed,</span><br>built and shipped.</h2></div><p>Native iOS, Arabic-first, private by default. No ads, no tracking.</p></div>
 <div class="bento">
 <article class="gc app rv">
-<div class="vis" style="--c:#7c5cff"><img src="assets/shots/darbak-real.webp" alt="Darbak" loading="lazy"><span class="soon">Coming soon · App Store</span></div>
-<div class="txt"><div class="head"><img src="assets/img/darbak.png" alt=""><div><h3>Darbak<span>دربك</span></h3><div class="kind">Fitness · Social</div></div></div>
+<div class="vis" style="--c:#7c5cff"><img src="assets/shots/khatwatak-real.webp" alt="Khatwatak" loading="lazy"><span class="soon">Coming soon · App Store</span></div>
+<div class="txt"><div class="head"><img src="assets/img/khatwatak.png" alt=""><div><h3>Khatwatak<span>خطوتك</span></h3><div class="kind">Fitness · Social</div></div></div>
 <p class="l">A step counter that turns walking into a game you play with friends.</p><div class="tags"><span>SwiftUI</span><span>HealthKit</span><span>WidgetKit</span><span>Live Activities</span><span>Supabase</span><span>PostgreSQL</span></div>
-<div class="act"><a class="btn w sm" href="darbak/index.html">View project ↗</a><span class="btn g sm off" title="Coming soon">🔒 Download · Soon</span></div></div>
+<div class="act"><a class="btn w sm" href="khatwatak/index.html">View project ↗</a><span class="btn g sm off" title="Coming soon">🔒 Download · Soon</span></div></div>
 </article>
 <article class="gc app rv">
 <div class="vis" style="--c:#14c38e"><img src="assets/shots/salati-1.webp" alt="Salati" loading="lazy"></div>
@@ -115,7 +115,7 @@ const ph=document.querySelector('.phones');
 if(ph&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{const x=(e.clientX/innerWidth-.5)*16,y=(e.clientY/innerHeight-.5)*-10;ph.style.transform=`rotateY(${x}deg) rotateX(${y}deg)`})}
 document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count,d=el.dataset.dec|0,suf=el.dataset.suf||'';new IntersectionObserver((en,o)=>{if(!en[0].isIntersecting)return;o.disconnect();let s=null;const step=ts=>{s=s||ts;const p=Math.min((ts-s)/1400,1),v=t*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}).observe(el)});
 const term=document.getElementById('type');
-if(term){const L=[['whoami','0xF8D · cybersecurity specialist &amp; iOS developer'],['ls ./apps','<span class="m">darbak/  salati/  baloot/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
+if(term){const L=[['whoami','0xF8D · cybersecurity specialist &amp; iOS developer'],['ls ./apps','<span class="m">khatwatak/  salati/  baloot/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
  const P='<span class="p">~</span> ',NL=String.fromCharCode(10);let done='',i=0;
  const typeLine=()=>{if(i>=L.length){term.innerHTML=done+P+'<span class="cursor"></span>';return}
   const [c,r]=L[i++];let k=0;

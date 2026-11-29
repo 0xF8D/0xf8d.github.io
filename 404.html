@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Join a group on Darbak</title>
-<meta name="description" content="Your friends challenged you on Darbak">
-<meta property="og:title" content="Join a group on Darbak">
-<meta property="og:description" content="Your friends challenged you on Darbak">
-<meta property="og:image" content="https://0xf8d.com/assets/img/darbak-banner.jpg">
+<title>Join a group on Khatwatak</title>
+<meta name="description" content="Your friends challenged you on Khatwatak">
+<meta property="og:title" content="Join a group on Khatwatak">
+<meta property="og:description" content="Your friends challenged you on Khatwatak">
+<meta property="og:image" content="https://0xf8d.com/assets/img/khatwatak-banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="/assets/img/favicon.png">
@@ -22,20 +22,20 @@
 
 <main class="page" style="text-align:center">
 <div id="join" style="display:none">
-<img src="/assets/img/darbak.png" alt="" style="width:96px;height:96px;border-radius:24px;margin:0 auto;box-shadow:0 16px 40px #000">
+<img src="/assets/img/khatwatak.png" alt="" style="width:96px;height:96px;border-radius:24px;margin:0 auto;box-shadow:0 16px 40px #000">
 <h1 style="font-size:52px;font-weight:700;letter-spacing:-.04em;margin-top:26px;line-height:1">You've been <span class="grad">challenged.</span></h1>
-<p style="font-family:Tajawal;font-size:20px;color:var(--t2);margin-top:12px" dir="rtl">أخوياك يتحدونك في دربك 🔥</p>
+<p style="font-family:Tajawal;font-size:20px;color:var(--t2);margin-top:12px" dir="rtl">أخوياك يتحدونك في خطوتك 🔥</p>
 <div class="code" id="code"></div>
-<div class="cta" style="justify-content:center"><a class="btn w" id="open" href="#">Open Darbak · افتح دربك</a><a class="btn g" href="/darbak/index.html">Get the app</a></div>
-<p style="margin-top:22px;color:var(--t3);font-family:Tajawal" dir="rtl">لو ما انفتح: افتح دربك ← القروب ← ＋ ← حط الكود</p>
+<div class="cta" style="justify-content:center"><a class="btn w" id="open" href="#">Open Khatwatak · افتح خطوتك</a><a class="btn g" href="/khatwatak/index.html">Get the app</a></div>
+<p style="margin-top:22px;color:var(--t3);font-family:Tajawal" dir="rtl">لو ما انفتح: افتح خطوتك ← القروب ← ＋ ← حط الكود</p>
 </div>
 <div id="nf"><span class="mono" style="color:var(--a1)">// 404</span><h1 style="font-size:72px;font-weight:700;letter-spacing:-.05em;margin-top:10px">Lost the <span class="grad">path.</span></h1><div class="cta" style="justify-content:center"><a class="btn g" href="/index.html">Back home</a></div></div>
 </main>
 <script>
-var m=location.pathname.match(/\/darbak\/join\/([A-Za-z0-9]{8})\/?$/);
+var m=location.pathname.match(/\/(?:khatwatak|darbak)\/join\/([A-Za-z0-9]{8})\/?$/);
 if(m){var c=m[1].toUpperCase();document.getElementById('nf').style.display='none';document.getElementById('join').style.display='block';
 document.getElementById('code').innerHTML=c.split('').map(function(x){return '<span>'+x+'</span>'}).join('');
-document.getElementById('open').href='darbak://join/'+c;document.title='Join group '+c+' · Darbak';}
+document.getElementById('open').href='darbak://join/'+c;document.title='Join group '+c+' · Khatwatak';}
 </script><footer><div class="wrap"><span>© 2026 0xF8D · Saudi Made 🇸🇦</span><span><a href="https://github.com/0xF8D">GitHub</a> · <a href="mailto:hello@0xf8d.com">hello@0xf8d.com</a></span></div></footer>
 <script>
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
@@ -45,7 +45,7 @@ const ph=document.querySelector('.phones');
 if(ph&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{const x=(e.clientX/innerWidth-.5)*16,y=(e.clientY/innerHeight-.5)*-10;ph.style.transform=`rotateY(${x}deg) rotateX(${y}deg)`})}
 document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count,d=el.dataset.dec|0,suf=el.dataset.suf||'';new IntersectionObserver((en,o)=>{if(!en[0].isIntersecting)return;o.disconnect();let s=null;const step=ts=>{s=s||ts;const p=Math.min((ts-s)/1400,1),v=t*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}).observe(el)});
 const term=document.getElementById('type');
-if(term){const L=[['whoami','0xF8D · cybersecurity specialist &amp; iOS developer'],['ls ./apps','<span class="m">darbak/  salati/  baloot/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
+if(term){const L=[['whoami','0xF8D · cybersecurity specialist &amp; iOS developer'],['ls ./apps','<span class="m">khatwatak/  salati/  baloot/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
  const P='<span class="p">~</span> ',NL=String.fromCharCode(10);let done='',i=0;
  const typeLine=()=>{if(i>=L.length){term.innerHTML=done+P+'<span class="cursor"></span>';return}
   const [c,r]=L[i++];let k=0;
