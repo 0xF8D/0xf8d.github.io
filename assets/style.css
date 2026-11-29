@@ -26,7 +26,7 @@ img{display:block;max-width:100%}
 
 /* backdrop: dot grid + aurora */
 .bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.bg .dots{position:absolute;inset:0;background-image:radial-gradient(#ffffff12 1px,transparent 1px);background-size:28px 28px;
+.bg .dots{position:absolute;inset:0;background-image:radial-gradient(#ffffff0b 1px,transparent 1px);background-size:28px 28px;
   -webkit-mask:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);mask:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
 .bg .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:float 18s ease-in-out infinite}
 .bg .b1{width:520px;height:520px;background:var(--a2);opacity:.12;top:-220px;left:10%}
