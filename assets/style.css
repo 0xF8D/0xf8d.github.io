@@ -212,3 +212,4 @@ footer a:hover{color:var(--t1)}
 
 .btn.off{opacity:.5;cursor:not-allowed;pointer-events:none}
 .soon{position:absolute;top:16px;left:16px;z-index:2;font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:#000;background:var(--a2);border-radius:999px;padding:5px 10px}
+.shots.multi{gap:14px;max-height:520px}.shots.multi img{width:min(250px,31%);border-radius:clamp(14px,3vw,28px);box-shadow:0 0 0 clamp(3px,.8vw,6px) #16161c,0 0 0 clamp(4px,.9vw,7px) #ffffff1a,0 30px 60px #000}.shots.multi img:nth-child(2){transform:translateY(24px)}
