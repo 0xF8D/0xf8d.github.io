@@ -32,6 +32,13 @@
 <div id="nf"><span class="mono" style="color:var(--a1)">// 404</span><h1 style="font-size:72px;font-weight:700;letter-spacing:-.05em;margin-top:10px">Lost the <span class="grad">path.</span></h1><div class="cta" style="justify-content:center"><a class="btn g" href="/index.html">Back home</a></div></div>
 </main>
 <script>
+var iv=location.pathname.match(/\/khatwatak\/i\/([A-Fa-f0-9]{8})\/?$/);
+if(iv){var ic=iv[1].toUpperCase();document.getElementById('nf').style.display='none';document.getElementById('join').style.display='block';
+document.querySelector('#join h1').innerHTML='Walk with <span class="grad">me.</span>';
+document.querySelector('#join p').textContent='صاحبك يدعوك لخطوتك 👟 حمّل التطبيق وحط كوده';
+document.getElementById('code').innerHTML=ic.split('').map(function(x){return '<span>'+x+'</span>'}).join('');
+document.getElementById('open').href='darbak://invite/'+ic;document.title='Invite '+ic+' · Khatwatak';
+var h=document.querySelector('#join p[style*="margin-top:22px"]');if(h)h.textContent='بعد ما تحمّله: الإعدادات ← ادعُ أخوياك ← حط الكود';}
 var m=location.pathname.match(/\/(?:khatwatak|darbak)\/join\/([A-Za-z0-9]{8})\/?$/);
 if(m){var c=m[1].toUpperCase();document.getElementById('nf').style.display='none';document.getElementById('join').style.display='block';
 document.getElementById('code').innerHTML=c.split('').map(function(x){return '<span>'+x+'</span>'}).join('');
