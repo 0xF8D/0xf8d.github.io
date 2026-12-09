@@ -22,65 +22,140 @@
 
 <main class="page"><a class="back" href="index.html">← Khatwatak</a>
 <div class="ah"><img src="../assets/img/khatwatak.png" alt=""><div><h1>Privacy</h1><p>Khatwatak · خطوتك</p></div></div>
-<div class="prose"><p><strong>Last updated:</strong> November 29, 2026</p>
-<p>Khatwatak is a step counter developed by <strong>0xF8D</strong> and <strong>Voidenns</strong>.</p>
-<p><strong>Stays on your device:</strong> steps, distance, active energy and flights read from Apple Health (read-only), phone pedometer data, water and food logs, goals and settings, your block list, and step totals imported from a Health export.</p>
-<p><strong>Sent to our server, only with your consent (for groups or the leaderboard):</strong> your chosen name, your level, daily totals of steps, floors and distance for up to the last 35 days (and whether you hit your goal that day), whether you have Khatwatak Plus, the app version, a random device ID with a hashed secret, an invite code if you enter one, reports you submit about other users, and if you choose Sign in with Apple, an anonymous Apple user ID (and your first name the first time, if you share it) so you can restore your account on a new phone. We never see your email.</p>
-<p><strong>Who sees it:</strong> members of your groups; all app users if you turn on the public leaderboard yourself (off by default, you can turn it off any time); the developer sees aggregate stats and reports to run the service and prevent abuse. Data is hosted on Supabase.</p>
-<p><strong>Purchases:</strong> Khatwatak Plus is a one-time purchase handled entirely by Apple. We never see or store payment details.</p>
-<p><strong>Never collected:</strong> no login, email or phone number; no location is sent (Walk Mode uses location only while you turn it on, to follow your walk with the screen locked); no ads, tracking, data selling or third-party sharing. Health data is never used for advertising or stored in iCloud.</p>
-<p><strong>Deleting your data:</strong> Settings → "حسابك في القروب" → "احذف حسابي وبياناتي" deletes everything about you from the server immediately. On-device data is removed when you delete the app.</p>
-<p><strong>Children:</strong> not directed to children under 13.</p>
-<p><strong>Contact:</strong> <a href="mailto:support@0xf8d.com">support@0xf8d.com</a></p></div>
-<div class="prose ar"><p><strong>آخر تحديث:</strong> ٢٩ نوفمبر ٢٠٢٦</p>
+<div class="prose"><p><strong>Last updated:</strong> December 9, 2026</p>
+<p>Khatwatak is a step counter developed by <strong>0xF8D</strong> and <strong>Voidenns</strong>. This page explains what data the app uses, where it is stored, and who can see it.</p>
+<h2>1. Data that stays on your phone</h2>
+<ul>
+<li><strong>Apple Health (HealthKit):</strong> steps, distance, active energy and flights. The app only <strong>reads</strong>; it never writes to or changes Health.</li>
+<li><strong>Motion &amp; Fitness:</strong> steps from the phone's pedometer, so the number updates while you walk.</li>
+<li><strong>Health export file</strong> (if you import one): we read daily step totals only.</li>
+<li><strong>Your block list.</strong></li>
+</ul>
+<h2>2. Data sent to our server (with your consent)</h2>
+<p>When you agree to share (for groups and the leaderboard), the app sends:</p>
+<ul>
+<li><strong>Your name:</strong> an automatic name (like Walker1234) is created for you, and you can change it. Names are unique across users.</li>
+<li>Your level in the app.</li>
+<li>Daily totals of your steps, floors and distance (up to the last 35 days), and whether you hit your goal. Daily numbers only.</li>
+<li>Whether you have Khatwatak Plus.</li>
+<li>The app version.</li>
+<li>A random ID created on your phone, and a hash of a secret that never leaves your phone.</li>
+<li><strong>Push notification token (from Apple):</strong> so we can send you group and challenge notifications and Khatwatak news.</li>
+<li>An invite code if you enter one, and reports you submit about other users.</li>
+</ul>
+<h2>3. Sign in with Apple and backup (optional)</h2>
+<p>If you sign in with Apple:</p>
+<ul>
+<li>We store an anonymous Apple user ID to link your account, and your first name the first time only, if you choose to share it. <strong>We never see your email.</strong></li>
+<li>We keep a backup of your goal, theme, water log, food and recipe log, streak, and some settings, so everything comes back if you delete the app or change phones.</li>
+<li>If you don't sign in with Apple, this data stays on your phone only.</li>
+</ul>
+<h2>4. Camera and barcode scanning (Plus)</h2>
+<ul>
+<li>The camera only runs when you open the barcode scanner yourself. No images are stored or sent.</li>
+<li>We send <strong>only the barcode number</strong> to Open Food Facts (an open food database) to get the product's details.</li>
+</ul>
+<h2>5. Purchases</h2>
+<ul>
+<li>Khatwatak Plus is a one-time purchase through Apple, and payment is handled entirely by Apple. We never see or store payment details.</li>
+<li>To activate Plus and confirm the purchase is valid, we send the purchase transaction ID to our server and verify it with Apple.</li>
+</ul>
+<h2>6. Who can see your data?</h2>
+<ul>
+<li><strong>Groups:</strong> members of your groups see your name, steps and rank.</li>
+<li><strong>Leaderboard and champions history:</strong> if you turn on the leaderboard yourself, your name and steps are visible to all users, and if you win, your name appears in the champions history. It is off by default and you can turn it off any time.</li>
+<li><strong>The developer:</strong> sees aggregate stats and reports to run the service and prevent abuse.</li>
+<li><strong>Where is it stored?</strong> In a database on Supabase (cloud hosting).</li>
+</ul>
+<h2>7. What we never do</h2>
+<ul>
+<li>We don't collect your location.</li>
+<li>We don't ask for your email or phone number.</li>
+<li>No ads, no tracking, no selling data.</li>
+<li>Health data is never used for advertising.</li>
+</ul>
+<h2>8. Notifications</h2>
+<ul>
+<li>We send notifications about your groups and challenges, and Khatwatak news and challenges.</li>
+<li>You can turn them off any time in iPhone Settings → Notifications → Khatwatak.</li>
+</ul>
+<h2>9. Deleting your data</h2>
+<ul>
+<li><strong>In the app:</strong> Settings → "حسابك" → "احذف حسابي وبياناتي". Everything about you is deleted from the server immediately, including your backup and daily numbers. You leave all groups, and groups you own are deleted.</li>
+<li><strong>Data on your phone:</strong> removed when you delete the app.</li>
+<li><strong>Leaving a group:</strong> group page → ⋯ button → "اطلع من القروب".</li>
+</ul>
+<h2>10. Children</h2>
+<p>The app is not directed to children under 13, and we don't knowingly collect their data.</p>
+<h2>11. Contact</h2>
+<p>Any questions: <a href="mailto:support@0xf8d.com">support@0xf8d.com</a></p></div>
+<div class="prose ar"><p><strong>آخر تحديث:</strong> ٩ ديسمبر ٢٠٢٦</p>
 <p>خطوتك تطبيق عداد خطوات من تطوير <strong>0xF8D</strong> و<strong>Voidenns</strong>. هذي الصفحة توضح وش البيانات اللي يستخدمها التطبيق، ووين تنحفظ، ومين يشوفها.</p>
 <h2>١. البيانات اللي تبقى في جوالك</h2>
-<p>هذي ما تطلع من جوالك أبداً:</p>
 <ul>
-<li><strong>من تطبيق «صحتي» (HealthKit):</strong> الخطوات، والمسافة، والسعرات النشطة، والطوابق. التطبيق <strong>يقرأ</strong> بس، وما يكتب ولا يعدل شي في «صحتي».</li>
+<li><strong>من «صحتي» (HealthKit):</strong> الخطوات والمسافة والسعرات النشطة والطوابق. التطبيق <strong>يقرأ</strong> بس، وما يكتب ولا يعدل شي.</li>
 <li><strong>من عداد الجوال (Motion &amp; Fitness):</strong> الخطوات، عشان الرقم يتحدث وأنت تمشي.</li>
-<li><strong>اللي تسجله بنفسك:</strong> المويه، والأكل والطبخات، والأهداف والإعدادات، وقائمة الأشخاص اللي حظرتهم.</li>
-<li><strong>ملف التصدير من «صحتي»</strong> (لو استوردته): التطبيق يقرأ منه مجاميع الخطوات اليومية بس، ويحفظها في الجوال.</li>
+<li><strong>ملف التصدير من «صحتي»</strong> (لو استوردته): نقرأ منه مجاميع الخطوات اليومية بس.</li>
+<li><strong>قائمة الأشخاص اللي حظرتهم.</strong></li>
 </ul>
-<h2>٢. البيانات اللي تنرسل للسيرفر (بموافقتك بس)</h2>
-<p>لو وافقت على المشاركة (عشان القروبات أو لوحة الصدارة)، التطبيق يرسل:</p>
+<h2>٢. البيانات اللي تنرسل للسيرفر (بموافقتك)</h2>
+<p>لما توافق على المشاركة (للقروبات ولوحة الصدارة)، يرسل التطبيق:</p>
 <ul>
-<li><strong>اسمك</strong> اللي تختاره أنت.</li>
-<li><strong>مستواك</strong> في التطبيق.</li>
-<li><strong>مجموع خطواتك وطوابقك ومسافتك لكل يوم</strong> (آخر ٣٥ يوم بالكثير)، وهل وصلت هدفك ذاك اليوم. <strong>أرقام يومية بس</strong>، بدون أي تفاصيل ثانية من «صحتي».</li>
-<li><strong>هل أنت مشترك في «خطوتك بلس»</strong> (عشان يطلع الإطار الذهبي).</li>
-<li><strong>رقم نسخة التطبيق.</strong></li>
-<li><strong>معرّف عشوائي</strong> يتسوى في جوالك، و<strong>بصمة مشفرة</strong> من رمز سري. الرمز نفسه ما يطلع من جوالك.</li>
-<li><strong>كود الدعوة</strong> لو حطيت كود أحد دعاك (عشان ياخذ هديته).</li>
-<li><strong>البلاغات</strong> اللي ترسلها عن أحد (اسمه والسبب).</li>
-<li><strong>لو سجلت دخول بأبل (اختياري):</strong> معرّف مجهول من أبل عشان نربطه بحسابك وترجع له لو غيرت جوالك. وأول مرة بس، اسمك الأول لو اخترت تشاركه. ما نشوف إيميلك.</li>
+<li><strong>اسمك:</strong> يتسوى لك اسم تلقائي (مثل Walker1234) وتقدر تغيره. الأسماء ما تتكرر بين المستخدمين.</li>
+<li>مستواك في التطبيق.</li>
+<li>مجموع خطواتك وطوابقك ومسافتك لكل يوم (آخر ٣٥ يوم بالكثير)، وهل وصلت هدفك. أرقام يومية بس.</li>
+<li>هل أنت مشترك في «خطوتك بلس».</li>
+<li>رقم نسخة التطبيق.</li>
+<li>معرّف عشوائي يتسوى في جوالك، وبصمة مشفرة من رمز سري ما يطلع من جوالك.</li>
+<li><strong>رمز الإشعارات (من أبل):</strong> عشان نوصل لك إشعارات القروب والتحديات وأخبار خطوتك.</li>
+<li>كود الدعوة لو حطيته، والبلاغات اللي ترسلها عن أحد.</li>
 </ul>
-<p><strong>مين يشوفها؟</strong></p>
+<h2>٣. تسجيل الدخول بأبل والنسخة الاحتياطية (اختياري)</h2>
+<p>لو سجلت دخول بأبل:</p>
 <ul>
-<li><strong>القروبات:</strong> أعضاء القروبات اللي أنت فيها بس.</li>
-<li><strong>لوحة الصدارة:</strong> لو شغلتها بنفسك، يطلع اسمك ومستواك ومجموع خطواتك لكل مستخدمين التطبيق. تقدر تطفيها أي وقت، وهي مطفية في البداية.</li>
+<li>نحفظ معرّف مجهول من أبل عشان نربطه بحسابك. وأول مرة بس، اسمك الأول لو اخترت تشاركه. <strong>ما نشوف إيميلك.</strong></li>
+<li>نحفظ نسخة احتياطية من: هدفك، والثيم، وسجل المويه، وسجل الأكل والطبخات، وسلسلة أيامك، وبعض الإعدادات. عشان لو حذفت التطبيق أو غيرت جوالك يرجع لك كل شي.</li>
+<li>لو ما سجلت دخول بأبل، هذي البيانات تبقى في جوالك بس.</li>
+</ul>
+<h2>٤. الكاميرا ومسح الباركود (بلس)</h2>
+<ul>
+<li>الكاميرا تشتغل بس لما تفتح ماسح الباركود بنفسك، وما نحفظ ولا نرسل أي صورة.</li>
+<li>نرسل <strong>رقم الباركود بس</strong> لخدمة Open Food Facts (قاعدة بيانات مفتوحة للأغذية) عشان نجيب معلومات المنتج.</li>
+</ul>
+<h2>٥. الشراء</h2>
+<ul>
+<li>«خطوتك بلس» شراء مرة وحدة عن طريق أبل، والدفع كله عند أبل. ما نشوف ولا نحفظ أي بيانات دفع.</li>
+<li>عشان نفعّل بلس ونتأكد إن الشراء صحيح، نرسل رقم عملية الشراء لسيرفرنا ونتحقق منه عند أبل.</li>
+</ul>
+<h2>٦. مين يشوف بياناتك؟</h2>
+<ul>
+<li><strong>القروب:</strong> أعضاء القروبات اللي أنت فيها يشوفون اسمك وخطواتك وترتيبك.</li>
+<li><strong>لوحة الصدارة وسجل الأبطال:</strong> لو شغلت لوحة الصدارة بنفسك، يطلع اسمك وخطواتك لكل المستخدمين، ولو فزت يطلع اسمك في سجل الأبطال. مطفية في البداية وتقدر تطفيها أي وقت.</li>
 <li><strong>المطور:</strong> يشوف الإحصائيات العامة والبلاغات عشان يدير الخدمة ويمنع الإساءة.</li>
+<li><strong>وين تنحفظ؟</strong> في قاعدة بيانات على Supabase (استضافة سحابية).</li>
 </ul>
-<p><strong>وين تنحفظ؟</strong> في قاعدة بيانات على <strong>Supabase</strong>، وهي خدمة استضافة سحابية.</p>
-<h2>٣. الشراء</h2>
-<p>«خطوتك بلس» شراء مرة وحدة عن طريق <strong>أبل</strong>. الدفع كله عند أبل، وإحنا ما نشوف ولا نحفظ أي بيانات دفع.</p>
-<h2>٤. اللي ما نجمعه أبداً</h2>
+<h2>٧. اللي ما نسويه أبداً</h2>
 <ul>
-<li>ما فيه <strong>تسجيل دخول</strong>، ولا <strong>إيميل</strong>، ولا <strong>رقم جوال</strong>.</li>
-<li>ما نرسل <strong>موقعك</strong>. «وضع المشي» يستخدم الموقع بس وأنت شغله، عشان يتابع مشيتك وأنت قافل الشاشة، وما يحفظه ولا يرسله.</li>
-<li>ما فيه <strong>إعلانات</strong>، ولا <strong>تتبع</strong>، ولا <strong>بيع بيانات</strong>، ولا مشاركتها مع أي طرف ثالث.</li>
-<li>بيانات «صحتي» <strong>ما تُستخدم للإعلانات</strong> ولا تنحفظ في iCloud.</li>
+<li>ما نجمع موقعك.</li>
+<li>ما نطلب إيميل ولا رقم جوال.</li>
+<li>ما فيه إعلانات، ولا تتبع، ولا بيع بيانات.</li>
+<li>بيانات «صحتي» ما تُستخدم للإعلانات.</li>
 </ul>
-<h2>٥. حذف بياناتك</h2>
+<h2>٨. الإشعارات</h2>
 <ul>
-<li><strong>من التطبيق:</strong> الإعدادات ← «حسابك في القروب» ← <strong>«احذف حسابي وبياناتي»</strong>. ينحذف كل شي عنك من السيرفر على طول (ومنها أرقامك اليومية)، وتطلع من كل القروبات، والقروبات اللي أنت مالكها تنحذف.</li>
-<li><strong>البيانات اللي في جوالك:</strong> تنحذف لما تحذف التطبيق.</li>
-<li><strong>الطلع من قروب:</strong> من صفحة القروب ← زر ⋯ ← «اطلع من القروب».</li>
+<li>نرسل إشعارات عن قروبك وتحدياتك، وأخبار وتحديات خطوتك.</li>
+<li>تقدر توقفها أي وقت من إعدادات الجوال ← الإشعارات ← خطوتك.</li>
 </ul>
-<h2>٦. الأطفال</h2>
+<h2>٩. حذف بياناتك</h2>
+<ul>
+<li><strong>من التطبيق:</strong> الإعدادات ← «حسابك» ← <strong>«احذف حسابي وبياناتي»</strong>. ينحذف كل شي عنك من السيرفر على طول، ومنها النسخة الاحتياطية وأرقامك اليومية، وتطلع من كل القروبات، والقروبات اللي أنت مالكها تنحذف.</li>
+<li><strong>بيانات جوالك:</strong> تنحذف لما تحذف التطبيق.</li>
+<li><strong>الطلعة من قروب:</strong> صفحة القروب ← زر ⋯ ← «اطلع من القروب».</li>
+</ul>
+<h2>١٠. الأطفال</h2>
 <p>التطبيق مو موجه للأطفال تحت ١٣ سنة، وما نجمع بياناتهم عن قصد.</p>
-<h2>٧. التواصل</h2>
-<p>لأي سؤال عن الخصوصية: <a href="mailto:support@0xf8d.com">support@0xf8d.com</a></p></div>
+<h2>١١. التواصل</h2>
+<p>لأي سؤال: <a href="mailto:support@0xf8d.com">support@0xf8d.com</a></p></div>
 </main><footer><div class="wrap"><span>© 2026 0xF8D · Saudi Made 🇸🇦</span><span><a href="https://github.com/0xF8D">GitHub</a> · <a href="mailto:hello@0xf8d.com">hello@0xf8d.com</a></span></div></footer>
 <script>
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
