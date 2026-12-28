@@ -215,3 +215,30 @@ footer a:hover{color:var(--t1)}
 .shots.multi{gap:16px;max-height:none;overflow-x:auto;overflow-y:hidden;justify-content:flex-start;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:28px 18px 22px}
 .shots.multi img{width:min(230px,66vw);flex:none;scroll-snap-align:center;transform:none;border-radius:clamp(14px,3vw,26px);box-shadow:0 0 0 5px #16161c,0 0 0 6px #ffffff1a,0 20px 44px #0009}
 .shots.multi::-webkit-scrollbar{height:6px}.shots.multi::-webkit-scrollbar-thumb{background:#ffffff22;border-radius:6px}
+
+/* ===== كل صفحة تطبيق تاخذ ثيم تطبيقها ===== */
+/* خطوتك — ليلي (بنفسجي/سماوي زي التطبيق) */
+body.night{--bg:#0c0820;--card:#161033;--card2:#1c1543;--line:#ffffff10;--line2:#ffffff1e;
+  --t1:#f2efff;--t2:#aaa2cf;--t3:#6e6796;--a1:#2fe6ff;--a2:#8b6bff;--a3:#c79bff;--ok:#49f5b0}
+body.night .shots img,body.night .shots.multi img{box-shadow:0 0 0 5px #221a4a,0 0 0 6px #ffffff1a,0 22px 48px #000a}
+
+/* شيريا — الفاخر (كريمي/ذهبي زي تطبيق البلوت) */
+body.lux{--bg:#f4ecdc;--card:#fffdf7;--card2:#ffffff;--line:#2a1c0812;--line2:#2a1c0824;
+  --t1:#20160a;--t2:#6d5c3e;--t3:#a08a63;--a1:#caa24f;--a2:#a8823a;--a3:#e6c877;--ok:#1a9b64;
+  background:#f4ecdc;color:#20160a}
+body.lux .bg .dots{background-image:radial-gradient(#2a1c0810 1px,transparent 1px)}
+body.lux .bg .blob{opacity:.1}
+body.lux nav{background:#fffdf7d9;border-color:var(--line2)}
+body.lux nav ul a:hover{background:#2a1c0808}
+body.lux .btn.w{background:var(--a2);color:#fff}
+body.lux .btn.w:hover{box-shadow:0 0 0 4px #a8823a22,0 10px 30px #a8823a55}
+body.lux .btn.g{background:#2a1c0808;border-color:var(--line2);color:var(--t1)}
+body.lux .btn.g:hover{background:#2a1c0814}
+body.lux .tags span{background:#2a1c0808;border-color:var(--line)}
+body.lux .ah img{box-shadow:0 12px 30px #a8823a30}
+body.lux .shots img{box-shadow:0 0 0 6px #efe3cc,0 20px 44px #a8823a2e}
+body.lux .shots.multi img{box-shadow:0 0 0 5px #efe3cc,0 14px 34px #a8823a2e}
+body.lux .shots.multi::-webkit-scrollbar-thumb{background:#2a1c0824}
+body.lux .prose a{color:var(--a2)}
+body.lux footer{border-color:var(--line)}
+body.lux ::selection{background:var(--a2);color:#fff}
