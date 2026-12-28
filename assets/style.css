@@ -243,3 +243,25 @@ body.lux .shots.multi::-webkit-scrollbar-thumb{background:#00000024}
 body.lux .prose a{color:var(--a2)}
 body.lux footer{border-color:var(--line)}
 body.lux ::selection{background:var(--a2);color:#fff}
+
+/* شيريا — خزامى (بنفسجي/ذهبي ملكي) */
+body.khuzama{--bg:#ece7f3;--card:#ffffff;--card2:#ffffff;--line:#2720380f;--line2:#2720381f;
+  --t1:#272038;--t2:#6e6686;--t3:#9a93ad;--a1:#8366bd;--a2:#6e4fa3;--a3:#a98fd6;--ok:#1a9b64;
+  background:#ece7f3;color:#272038}
+body.khuzama .bg .dots{background-image:radial-gradient(#27203810 1px,transparent 1px)}
+body.khuzama .bg .blob{opacity:.06}
+body.khuzama .bg{background:#ece7f3}
+body.khuzama nav{background:#ffffffd9;border-color:var(--line2)}
+body.khuzama nav ul a:hover{background:#6e4fa30a}
+body.khuzama .btn.w{background:var(--a2);color:#fff}
+body.khuzama .btn.w:hover{box-shadow:0 0 0 4px #6e4fa322,0 10px 30px #6e4fa355}
+body.khuzama .btn.g{background:#6e4fa30a;border-color:var(--line2);color:var(--t1)}
+body.khuzama .btn.g:hover{background:#6e4fa314}
+body.khuzama .tags span{background:#6e4fa30a;border-color:var(--line)}
+body.khuzama .ah img{box-shadow:0 12px 30px #6e4fa330}
+body.khuzama .shots img{box-shadow:0 0 0 6px #ddd5ea,0 20px 44px #6e4fa32e}
+body.khuzama .shots.multi img{box-shadow:0 0 0 5px #ddd5ea,0 14px 34px #6e4fa32e}
+body.khuzama .shots.multi::-webkit-scrollbar-thumb{background:#27203824}
+body.khuzama .prose a{color:var(--a2)}
+body.khuzama footer{border-color:var(--line)}
+body.khuzama ::selection{background:var(--a2);color:#fff}
