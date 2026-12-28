@@ -57,7 +57,7 @@ const SUPABASE_ANON = "sb_publishable_4p_BEJTvgXOGoD5XG0YkdA_41v-b82A";  // ال
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ar = n => new Intl.NumberFormat('ar-EG').format(n);
 const tm = s => ar(Math.floor(s/60)) + ':' + (s%60<10 ? '٠'+ar(s%60) : ar(s%60));
-let liveRoundStart = 0, liveOver = false;
+let liveRoundStart = 0, liveOver = false, pollTimer = null, rtTimer = null;
 const code = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
 
 async function tick(){
@@ -69,9 +69,16 @@ async function tick(){
       body: JSON.stringify({p_code: code})
     });
     const data = await res.json();
+    if(data && data.state && data.state.closed){
+      document.getElementById('content').innerHTML='<div class="msg">تم إغلاق المشاركة</div>';
+      document.getElementById('state').textContent='';
+      const rt=document.getElementById('rtimer'); if(rt) rt.textContent='';
+      clearInterval(pollTimer); clearInterval(rtTimer);
+      return;
+    }
     if(!data || !data.state){ document.getElementById('state').textContent='ما لقينا الصكّة (تأكد من الكود)'; return; }
     render(data.state);
-    document.getElementById('state').textContent='مباشر';
+    document.getElementById('state').textContent='';
   }catch(e){ document.getElementById('state').textContent='تعذّر الاتصال'; }
 }
 
@@ -93,9 +100,9 @@ function render(s){
 }
 
 tick();
-setInterval(tick, 1500);
+pollTimer = setInterval(tick, 1500);
 // تايمر الكبّة الحالية (يحسب لحظياً من وقت آخر تسجيل)
-setInterval(()=>{
+rtTimer = setInterval(()=>{
   const el = document.getElementById('rtimer'); if(!el) return;
   if(liveOver || !liveRoundStart){ el.textContent=''; return; }
   const s = Math.max(0, Math.floor((Date.now() - liveRoundStart)/1000));
