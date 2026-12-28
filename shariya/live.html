@@ -69,14 +69,19 @@ async function tick(){
       body: JSON.stringify({p_code: code})
     });
     const data = await res.json();
-    if(data && data.state && data.state.closed){
-      document.getElementById('content').innerHTML='<div class="msg">تم إغلاق المشاركة</div>';
+    if(data && data.state && (data.state.closed || data.state.invalid)){
+      document.getElementById('content').innerHTML='<div class="msg">'+(data.state.invalid?'الرابط غير صالح':'تم إغلاق المشاركة')+'</div>';
       document.getElementById('state').textContent='';
       const rt=document.getElementById('rtimer'); if(rt) rt.textContent='';
       clearInterval(pollTimer); clearInterval(rtTimer);
       return;
     }
-    if(!data || !data.state){ document.getElementById('state').textContent='ما لقينا الصكّة (تأكد من الكود)'; return; }
+    if(!data || !data.state){
+      document.getElementById('content').innerHTML='<div class="msg">الرابط غير صالح</div>';
+      document.getElementById('state').textContent='';
+      clearInterval(pollTimer); clearInterval(rtTimer);
+      return;
+    }
     render(data.state);
     document.getElementById('state').textContent='';
   }catch(e){ document.getElementById('state').textContent='تعذّر الاتصال'; }
