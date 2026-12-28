@@ -14,6 +14,8 @@ body{background:#16130E;color:#F3EAD7;min-height:100vh;padding:20px 14px 40px;}
 .hd h1{font-size:30px;font-weight:900;color:#F3EAD7;}
 .live{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:800;color:#7CC98B;margin-bottom:16px;}
 .live .dot{width:9px;height:9px;border-radius:50%;background:#7CC98B;animation:p 1.2s infinite;}
+.rtimer{text-align:center;font-size:15px;font-weight:800;color:#C9A659;margin-bottom:6px;font-variant-numeric:tabular-nums;min-height:18px;}
+.rr .v.t{color:#8C7F63;font-weight:700;font-size:14px;}
 @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
 .board{display:flex;gap:10px;}
 .col{flex:1;background:#1E1912;border:1px solid #3A2F1E;border-radius:16px;padding:16px 10px;text-align:center;}
@@ -40,6 +42,7 @@ tableWrap{display:block;}
 <body>
 <div class="wrap">
   <div class="hd"><span class="d">♥</span><h1>شيريا</h1><span class="d">♥</span></div>
+  <div class="rtimer" id="rtimer"></div>
   <div class="live"><span class="dot"></span><span id="state">يتصل…</span></div>
   <div id="content"><div class="msg">جاري التحميل…</div></div>
   <div class="foot">مشاهدة فقط · عبر تطبيق شيريا</div>
@@ -53,6 +56,8 @@ const SUPABASE_ANON = "sb_publishable_4p_BEJTvgXOGoD5XG0YkdA_41v-b82A";  // ال
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ar = n => new Intl.NumberFormat('ar-EG').format(n);
+const tm = s => ar(Math.floor(s/60)) + ':' + (s%60<10 ? '٠'+ar(s%60) : ar(s%60));
+let liveRoundStart = 0, liveOver = false;
 const code = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
 
 async function tick(){
@@ -73,7 +78,8 @@ async function tick(){
 function render(s){
   const us = s.teamUs || 'لنا', them = s.teamThem || 'لهم';
   const rounds = s.rounds || [];
-  let rows = rounds.map((r,i)=>`<div class="rr"><span class="i">${ar(i+1)}</span><span class="nt">${esc(r.note||'')}</span><span class="v us">${ar(r.us)}</span><span class="v">${ar(r.them)}</span></div>`).join('');
+  liveRoundStart = s.roundStart || 0; liveOver = !!s.over;
+  let rows = rounds.map((r)=>`<div class="rr"><span class="nt">${esc(r.note||'')}</span><span class="v us">${ar(r.us)}</span><span class="v">${ar(r.them)}</span><span class="v t">${tm(r.secs||0)}</span></div>`).join('');
   if(!rows) rows = '<div class="msg" style="padding:22px">لسه ما بدأت الجولات</div>';
   let win = '';
   if(s.over){ const w = s.winner==='them'? them : us; win = `<div class="win"><div class="b">🏆</div><h2>فاز ${esc(w)}</h2></div>`; }
@@ -83,11 +89,18 @@ function render(s){
       <div class="col"><div class="nm">${esc(them)}</div><div class="sub">لهم</div><div class="tot">${ar(s.them||0)}</div></div>
     </div>
     ${win}
-    <div class="log"><div class="hr"><span class="i" style="width:26px">#</span><span class="nt">الجولة</span><span class="v">لنا</span><span class="v">لهم</span></div>${rows}</div>`;
+    <div class="log"><div class="hr"><span class="nt">الجولة</span><span class="v">لنا</span><span class="v">لهم</span><span class="v">الوقت</span></div>${rows}</div>`;
 }
 
 tick();
 setInterval(tick, 1500);
+// تايمر الكبّة الحالية (يحسب لحظياً من وقت آخر تسجيل)
+setInterval(()=>{
+  const el = document.getElementById('rtimer'); if(!el) return;
+  if(liveOver || !liveRoundStart){ el.textContent=''; return; }
+  const s = Math.max(0, Math.floor((Date.now() - liveRoundStart)/1000));
+  el.textContent = '⏱ ' + tm(s);
+}, 1000);
 </script>
 </body>
 </html>
