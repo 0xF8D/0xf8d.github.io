@@ -223,22 +223,23 @@ body.night{--bg:#0c0820;--card:#161033;--card2:#1c1543;--line:#ffffff10;--line2:
 body.night .shots img,body.night .shots.multi img{box-shadow:0 0 0 5px #221a4a,0 0 0 6px #ffffff1a,0 22px 48px #000a}
 
 /* شيريا — الفاخر (كريمي/ذهبي زي تطبيق البلوت) */
-body.lux{--bg:#f4ecdc;--card:#fffdf7;--card2:#ffffff;--line:#2a1c0812;--line2:#2a1c0824;
-  --t1:#20160a;--t2:#6d5c3e;--t3:#a08a63;--a1:#caa24f;--a2:#a8823a;--a3:#e6c877;--ok:#1a9b64;
-  background:#f4ecdc;color:#20160a}
-body.lux .bg .dots{background-image:radial-gradient(#2a1c0810 1px,transparent 1px)}
-body.lux .bg .blob{opacity:.1}
-body.lux nav{background:#fffdf7d9;border-color:var(--line2)}
-body.lux nav ul a:hover{background:#2a1c0808}
+body.lux{--bg:#e2e2e2;--card:#ffffff;--card2:#ffffff;--line:#00000012;--line2:#00000024;
+  --t1:#1a1a1a;--t2:#6e6e6e;--t3:#9a9a9a;--a1:#caa24f;--a2:#a8823a;--a3:#e6c877;--ok:#1a9b64;
+  background:#e2e2e2;color:#1a1a1a}
+body.lux .bg .dots{background-image:radial-gradient(#00000010 1px,transparent 1px)}
+body.lux .bg .blob{opacity:.05}
+body.lux .bg{background:#e2e2e2}
+body.lux nav{background:#ffffffd9;border-color:var(--line2)}
+body.lux nav ul a:hover{background:#00000008}
 body.lux .btn.w{background:var(--a2);color:#fff}
 body.lux .btn.w:hover{box-shadow:0 0 0 4px #a8823a22,0 10px 30px #a8823a55}
-body.lux .btn.g{background:#2a1c0808;border-color:var(--line2);color:var(--t1)}
-body.lux .btn.g:hover{background:#2a1c0814}
-body.lux .tags span{background:#2a1c0808;border-color:var(--line)}
+body.lux .btn.g{background:#00000008;border-color:var(--line2);color:var(--t1)}
+body.lux .btn.g:hover{background:#00000014}
+body.lux .tags span{background:#00000008;border-color:var(--line)}
 body.lux .ah img{box-shadow:0 12px 30px #a8823a30}
-body.lux .shots img{box-shadow:0 0 0 6px #efe3cc,0 20px 44px #a8823a2e}
-body.lux .shots.multi img{box-shadow:0 0 0 5px #efe3cc,0 14px 34px #a8823a2e}
-body.lux .shots.multi::-webkit-scrollbar-thumb{background:#2a1c0824}
+body.lux .shots img{box-shadow:0 0 0 6px #d2d2d2,0 20px 44px #a8823a2e}
+body.lux .shots.multi img{box-shadow:0 0 0 5px #d2d2d2,0 14px 34px #a8823a2e}
+body.lux .shots.multi::-webkit-scrollbar-thumb{background:#00000024}
 body.lux .prose a{color:var(--a2)}
 body.lux footer{border-color:var(--line)}
 body.lux ::selection{background:var(--a2);color:#fff}
