@@ -5,43 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>شيريا — بث مباشر</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800;900&display=swap');
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Tajawal',sans-serif;}
-body{background:#e2e2e2;color:#1a1a1a;min-height:100vh;padding:20px 14px 40px;}
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Tajawal',sans-serif;-webkit-font-smoothing:antialiased;}
+body{background:radial-gradient(1100px 560px at 50% -12%, #F4F0FB, #E7E1F2 62%);color:#272038;min-height:100vh;padding:28px 14px 46px;}
 .wrap{max-width:460px;margin:0 auto;}
-.hd{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:6px;}
-.hd .d{font-size:22px;color:#1a140a;line-height:1;}
-.hd h1{font-size:30px;font-weight:900;color:#1a1a1a;}
-.live{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:800;color:#1a9b64;margin-bottom:16px;}
-.live .dot{width:9px;height:9px;border-radius:50%;background:#1a9b64;animation:p 1.2s infinite;}
-.rtimer{text-align:center;font-size:15px;font-weight:800;color:#a8823a;margin-bottom:6px;font-variant-numeric:tabular-nums;min-height:18px;}
-.rr .v.t{color:#8C7F63;font-weight:700;font-size:14px;}
-@keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
-.board{display:flex;gap:10px;}
-.col{flex:1;background:#ffffff;border:1px solid #d2d2d2;border-radius:16px;padding:16px 10px;text-align:center;}
-.col .nm{font-size:15px;font-weight:900;color:#a8823a;}
-.col .sub{font-size:11px;color:#8C7F63;min-height:14px;}
-.col .tot{font-size:58px;font-weight:900;line-height:1.05;color:#1a1a1a;}
-.us .tot{color:#a8823a;}
-tableWrap{display:block;}
-.log{margin-top:16px;background:#ffffff;border:1px solid #d2d2d2;border-radius:16px;overflow:hidden;}
-.log .hr{display:flex;padding:10px 14px;font-size:13px;font-weight:800;color:#8C7F63;border-bottom:1px solid #d2d2d2;}
-.rr{display:flex;align-items:center;padding:11px 14px;font-size:16px;border-bottom:1px solid #e4e4e4;}
-.rr:last-child{border-bottom:none;}
-.rr .i{width:26px;color:#8C7F63;font-weight:800;}
-.rr .nt{flex:1;font-weight:700;}
-.rr .v{width:52px;text-align:center;font-weight:900;}
-.rr .v.us{color:#a8823a;}
-.win{margin-top:16px;text-align:center;background:#ffffff;border:1px solid #d2d2d2;border-radius:16px;padding:20px;}
-.win .b{font-size:40px;}
-.win h2{font-size:26px;font-weight:900;color:#1a1a1a;margin-top:4px;}
-.msg{text-align:center;color:#8C7F63;padding:40px 10px;font-weight:700;}
-.foot{text-align:center;color:#6B5F47;font-size:12px;margin-top:20px;font-weight:700;}
+.hd{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:3px;}
+.hd .d{font-size:20px;color:#6E4FA3;line-height:1;}
+.hd h1{font-family:'Cairo',sans-serif;font-size:33px;font-weight:900;color:#272038;letter-spacing:-.5px;}
+.rule{width:54px;height:3px;border-radius:3px;margin:0 auto 14px;background:linear-gradient(90deg,transparent,#C9A24F,transparent);}
+.rtimer{text-align:center;font-size:15px;font-weight:800;color:#C9A24F;margin-bottom:14px;font-variant-numeric:tabular-nums;min-height:18px;}
+.rr .v.t{color:#A98FD6;font-weight:700;font-size:14px;}
+.board{display:flex;gap:11px;}
+.col{flex:1;border-radius:20px;padding:18px 10px 15px;text-align:center;}
+.col.us{background:linear-gradient(160deg,#7A5AB4,#684CA0);color:#fff;box-shadow:0 14px 32px #6e4fa342;}
+.col.them{background:#fff;border:1px solid #E4DEEF;color:#272038;box-shadow:0 10px 26px #27203814;}
+.col .nm{font-size:15px;font-weight:900;}
+.col.them .nm{color:#6E4FA3;}
+.col .sub{font-size:11px;font-weight:800;opacity:.72;min-height:14px;letter-spacing:1px;}
+.col .tot{font-size:60px;font-weight:900;line-height:1.02;}
+.log{margin-top:16px;background:#fff;border:1px solid #E4DEEF;border-radius:20px;overflow:hidden;box-shadow:0 10px 26px #27203810;}
+.log .hr{display:flex;padding:12px 16px;font-size:12px;font-weight:800;color:#8E85A6;background:#F4F0FA;}
+.log .hr .nt{flex:1;}
+.log .hr .v{width:50px;text-align:center;}
+.rr{display:flex;align-items:center;padding:13px 16px;font-size:16px;border-top:1px solid #F0ECF7;}
+.rr .nt{flex:1;font-weight:800;color:#272038;}
+.rr .v{width:50px;text-align:center;font-weight:900;}
+.rr .v.us{color:#6E4FA3;}
+.win{margin-top:16px;text-align:center;background:linear-gradient(160deg,#7A5AB4,#684CA0);color:#fff;border-radius:20px;padding:22px;box-shadow:0 14px 32px #6e4fa342;}
+.win .b{font-size:42px;}
+.win h2{font-family:'Cairo',sans-serif;font-size:26px;font-weight:900;margin-top:4px;}
+.msg{text-align:center;color:#8E85A6;padding:44px 10px;font-weight:700;}
+.foot{text-align:center;color:#9A93AD;font-size:12px;margin-top:22px;font-weight:700;}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="hd"><span class="d">♣</span><h1>شيريا</h1><span class="d">♣</span></div>
+  <div class="rule"></div>
   <div class="rtimer" id="rtimer"></div>
   <span id="state" style="display:none"></span>
   <div id="content"><div class="msg">جاري التحميل…</div></div>
