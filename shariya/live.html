@@ -43,7 +43,7 @@ tableWrap{display:block;}
 <div class="wrap">
   <div class="hd"><span class="d">♣</span><h1>شيريا</h1><span class="d">♣</span></div>
   <div class="rtimer" id="rtimer"></div>
-  <div class="live"><span class="dot"></span><span id="state">يتصل…</span></div>
+  <div class="live"><span class="dot"></span><span id="state">مباشر</span></div>
   <div id="content"><div class="msg">جاري التحميل…</div></div>
   <div class="foot">مشاهدة فقط · عبر تطبيق شيريا</div>
 </div>
@@ -71,7 +71,7 @@ async function tick(){
     const data = await res.json();
     if(!data || !data.state){ document.getElementById('state').textContent='ما لقينا الصكّة (تأكد من الكود)'; return; }
     render(data.state);
-    document.getElementById('state').textContent='محدّث الآن';
+    document.getElementById('state').textContent='مباشر';
   }catch(e){ document.getElementById('state').textContent='تعذّر الاتصال'; }
 }
 
