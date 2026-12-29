@@ -8,6 +8,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800;900&display=swap');
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Tajawal',sans-serif;-webkit-font-smoothing:antialiased;}
 body{background:radial-gradient(1100px 560px at 50% -12%, #F4F0FB, #E7E1F2 62%);color:#272038;min-height:100vh;padding:28px 14px 46px;}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:13px;z-index:50;background:linear-gradient(135deg,#C9A24F 25%,transparent 25%) 0 0/14px 13px,linear-gradient(225deg,#C9A24F 25%,transparent 25%) 0 0/14px 13px;}
 .wrap{max-width:460px;margin:0 auto;}
 .hd{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:3px;}
 .hd .d{font-size:20px;color:#6E4FA3;line-height:1;}
@@ -98,7 +99,7 @@ function render(s){
   document.getElementById('content').innerHTML = `
     <div class="board">
       <div class="col us"><div class="nm">${esc(us)}</div><div class="sub">لنا</div><div class="tot">${ar(s.us||0)}</div></div>
-      <div class="col"><div class="nm">${esc(them)}</div><div class="sub">لهم</div><div class="tot">${ar(s.them||0)}</div></div>
+      <div class="col them"><div class="nm">${esc(them)}</div><div class="sub">لهم</div><div class="tot">${ar(s.them||0)}</div></div>
     </div>
     ${win}
     <div class="log"><div class="hr"><span class="nt">الجولة</span><span class="v">لنا</span><span class="v">لهم</span><span class="v">الوقت</span></div>${rows}</div>`;

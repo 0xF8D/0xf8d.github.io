@@ -265,3 +265,4 @@ body.khuzama .shots.multi::-webkit-scrollbar-thumb{background:#27203824}
 body.khuzama .prose a{color:var(--a2)}
 body.khuzama footer{border-color:var(--line)}
 body.khuzama ::selection{background:var(--a2);color:#fff}
+body.khuzama::before{content:"";position:fixed;top:0;left:0;right:0;height:13px;z-index:200;background:linear-gradient(135deg,#C9A24F 25%,transparent 25%) 0 0/14px 13px,linear-gradient(225deg,#C9A24F 25%,transparent 25%) 0 0/14px 13px;pointer-events:none}
