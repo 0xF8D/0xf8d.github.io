@@ -269,25 +269,26 @@ body.khuzama::before{content:"";position:fixed;top:0;left:0;right:0;height:13px;
 body.khuzama::after{content:"";position:fixed;top:0;bottom:0;left:0;right:0;z-index:200;pointer-events:none;background:linear-gradient(45deg,#C9A24F 25%,transparent 25%) left top/13px 14px repeat-y,linear-gradient(135deg,#C9A24F 25%,transparent 25%) left top/13px 14px repeat-y,linear-gradient(315deg,#C9A24F 25%,transparent 25%) right top/13px 14px repeat-y,linear-gradient(225deg,#C9A24F 25%,transparent 25%) right top/13px 14px repeat-y}
 
 /* صلاتي — أخضر زمردي / كريمي / ذهبي */
-body.salati{--bg:#f3eee2;--card:#ffffff;--card2:#ffffff;--line:#1e3a2e12;--line2:#1e3a2e22;
-  --t1:#1e3a2e;--t2:#5f7060;--t3:#95a08f;--a1:#2f9168;--a2:#1e6b4a;--a3:#7cc9a0;--ok:#1a9b64;
-  background:#f3eee2;color:#1e3a2e}
-body.salati .bg .dots{background-image:radial-gradient(#1e3a2e10 1px,transparent 1px)}
-body.salati .bg .blob{opacity:.05}
-body.salati .bg{background:#f3eee2}
-body.salati nav{background:#fffefbd9;border-color:var(--line2)}
-body.salati nav ul a:hover{background:#1e6b4a0a}
-body.salati .btn.w{background:var(--a2);color:#fff}
-body.salati .btn.w:hover{box-shadow:0 0 0 4px #1e6b4a22,0 10px 30px #1e6b4a55}
-body.salati .btn.g{background:#1e6b4a0a;border-color:var(--line2);color:var(--t1)}
-body.salati .btn.g:hover{background:#1e6b4a14}
-body.salati .tags span{background:#1e6b4a0a;border-color:var(--line)}
-body.salati .ah img{box-shadow:0 12px 30px #1e6b4a30}
-body.salati .shots img{box-shadow:0 0 0 6px #e8e2d2,0 20px 44px #1e6b4a2e}
-body.salati .shots.multi img{box-shadow:0 0 0 5px #e8e2d2,0 14px 34px #1e6b4a2e}
-body.salati .shots.multi::-webkit-scrollbar-thumb{background:#1e3a2e24}
-body.salati .prose a{color:var(--a2)}
+body.salati{--bg:#07120d;--card:#0e1f17;--card2:#13291e;--line:#ffffff0d;--line2:#ffffff1a;
+  --t1:#eef5f0;--t2:#9fc0ac;--t3:#5f7d6b;--a1:#2fe6a5;--a2:#17a978;--a3:#c9a24f;--ok:#49f5b0;
+  background:#07120d;color:#eef5f0}
+body.salati .bg{background:radial-gradient(1100px 680px at 72% -8%,#0f3a28 0%,#081a12 48%,#07120d 100%)}
+body.salati .bg .dots{background-image:radial-gradient(#ffffff09 1px,transparent 1px)}
+body.salati .bg .blob{opacity:.2}
+body.salati .bg .b1{background:#17a978}
+body.salati .bg .b2{background:#0e8a7a}
+body.salati .bg .b3{background:#c9a24f;opacity:.14}
+body.salati nav{background:#07120dcc;border-color:var(--line2)}
+body.salati nav ul a:hover{background:#ffffff0d}
+body.salati .btn.w{background:linear-gradient(135deg,#17a978,#2fe6a5);color:#04140d}
+body.salati .btn.w:hover{box-shadow:0 0 0 4px #17a97822,0 10px 30px #17a97855}
+body.salati .btn.g{background:#ffffff08;border-color:var(--line2);color:var(--t1)}
+body.salati .btn.g:hover{background:#ffffff12}
+body.salati .tags span{background:#ffffff08;border-color:var(--line)}
+body.salati .ah img{box-shadow:0 12px 40px #17a97840}
+body.salati .shots img{box-shadow:0 0 0 5px #10271d,0 0 0 6px #ffffff14,0 22px 48px #000a}
+body.salati .shots.multi img{box-shadow:0 0 0 5px #10271d,0 14px 34px #000a}
+body.salati .prose a{color:var(--a1)}
+body.salati .prose strong{color:var(--t1)}
 body.salati footer{border-color:var(--line)}
-body.salati ::selection{background:var(--a2);color:#fff}
-body.salati::before{content:"";position:fixed;top:0;left:0;right:0;height:13px;z-index:200;pointer-events:none;background:linear-gradient(135deg,#C9A24F 25%,transparent 25%) 0 0/14px 13px,linear-gradient(225deg,#C9A24F 25%,transparent 25%) 0 0/14px 13px}
-body.salati::after{content:"";position:fixed;top:0;bottom:0;left:0;right:0;z-index:200;pointer-events:none;background:linear-gradient(45deg,#C9A24F 25%,transparent 25%) left top/13px 14px repeat-y,linear-gradient(135deg,#C9A24F 25%,transparent 25%) left top/13px 14px repeat-y,linear-gradient(315deg,#C9A24F 25%,transparent 25%) right top/13px 14px repeat-y,linear-gradient(225deg,#C9A24F 25%,transparent 25%) right top/13px 14px repeat-y}
+body.salati ::selection{background:var(--a2);color:#04140d}
