@@ -4,124 +4,284 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>0xF8D — Cybersecurity & iOS Developer</title>
-<meta name="description" content="Cybersecurity specialist and iOS developer from Saudi Arabia. Building Khatwatak, Miqat and Shariya.">
+<meta name="description" content="Abdulaziz Alfantoukh — cybersecurity specialist and iOS developer from Saudi Arabia. Creator of Miqat, Shariya and Khatwatak.">
 <meta property="og:title" content="0xF8D — Cybersecurity & iOS Developer">
-<meta property="og:description" content="Cybersecurity specialist and iOS developer from Saudi Arabia. Building Khatwatak, Miqat and Shariya.">
+<meta property="og:description" content="Cybersecurity specialist and iOS developer from Saudi Arabia. Creator of Miqat, Shariya and Khatwatak.">
 <meta property="og:image" content="https://0xf8d.com/assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#060507">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+:root{
+  --ink:#f5f1e6;--sub:#a49f91;--faint:#6b665b;
+  --gold:#c9a24f;--gold2:#e8c878;--goldDim:#c9a24f2e;
+  --bgx:#060507;--panel:#ffffff06;--line:#ffffff0f;--lineG:#c9a24f33;
+}
+html{scroll-behavior:smooth;background:var(--bgx)}
+body.ob{background:var(--bgx);color:var(--ink);font-family:var(--sans);overflow-x:hidden}
+body.ob .bg,body.ob .marq{display:none}
+/* premium atmosphere */
+.atmos{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.atmos .mesh{position:absolute;inset:-20%;
+  background:
+    radial-gradient(42% 42% at 78% 8%, #1a130a 0%, transparent 60%),
+    radial-gradient(40% 40% at 12% 22%, #0e1b16 0%, transparent 62%),
+    radial-gradient(50% 45% at 50% 108%, #12100a 0%, transparent 60%);
+  filter:saturate(1.1);animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.08)}}
+.atmos .grain{position:absolute;inset:0;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.atmos .ring{position:absolute;top:-280px;right:-260px;width:720px;height:720px;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent,var(--goldDim),transparent 40%);
+  -webkit-mask:radial-gradient(circle,transparent 58%,#000 59%);mask:radial-gradient(circle,transparent 58%,#000 59%);
+  opacity:.5;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* nav */
+body.ob nav{position:fixed;top:0;left:0;right:0;width:auto;transform:none;border-radius:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  padding:16px clamp(18px,5vw,56px);backdrop-filter:blur(14px);background:#060507b3;border:0;border-bottom:1px solid var(--line)}
+body.ob .logo{font-family:var(--mono);font-weight:600;font-size:15px;color:var(--ink);display:flex;gap:9px;align-items:center;text-decoration:none}
+body.ob .logo .sq{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1206;font-weight:700;border-radius:7px;padding:3px 6px;font-size:12px}
+body.ob nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+body.ob nav ul a{color:var(--sub);text-decoration:none;font-size:14px;transition:color .2s}
+body.ob nav ul a:hover{color:var(--ink)}
+.navcta{font-family:var(--mono);font-size:13px;color:#1a1206;background:linear-gradient(135deg,var(--gold2),var(--gold));
+  padding:9px 18px;border-radius:999px;text-decoration:none;font-weight:600;transition:transform .2s,box-shadow .2s}
+.navcta:hover{transform:translateY(-1px);box-shadow:0 8px 26px #c9a24f44}
+@media(max-width:680px){body.ob nav ul{display:none}}
+
+.shell{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+
+/* hero */
+.hero2{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:90px;padding-bottom:60px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;
+  color:var(--gold2);border:1px solid var(--lineG);background:#c9a24f0f;padding:7px 15px;border-radius:999px;width:max-content}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:#49f5b0;box-shadow:0 0 10px #49f5b0}
+.hero2 h1{font-size:clamp(44px,8.5vw,104px);line-height:.98;letter-spacing:-.035em;font-weight:700;margin:26px 0 0;max-width:14ch}
+.hero2 h1 .g{background:linear-gradient(120deg,var(--gold2),var(--gold) 55%,#8a6d2e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero2 .lead{margin-top:26px;max-width:52ch;font-size:clamp(16px,2.2vw,20px);color:var(--sub);line-height:1.6}
+.hero2 .lead b{color:var(--ink);font-weight:600}
+.hcta{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.b1,.b2{text-decoration:none;font-size:15px;font-weight:600;padding:14px 26px;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.b1{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1206}
+.b1:hover{transform:translateY(-2px);box-shadow:0 14px 36px #c9a24f44}
+.b2{border:1px solid var(--line);color:var(--ink);background:#ffffff06}
+.b2:hover{border-color:var(--lineG);background:#c9a24f0f}
+.hstats{display:flex;gap:clamp(22px,5vw,60px);margin-top:62px;flex-wrap:wrap}
+.hstats .s .n{font-size:clamp(26px,4vw,40px);font-weight:700;letter-spacing:-.02em}
+.hstats .s .n .g{background:linear-gradient(120deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hstats .s .l{font-family:var(--mono);font-size:12px;color:var(--faint);margin-top:4px}
+
+/* section heading */
+.sec{padding:clamp(70px,11vw,140px) 0}
+.khead{font-family:var(--mono);font-size:13px;color:var(--gold2);letter-spacing:.05em}
+.htitle{font-size:clamp(30px,5vw,56px);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:14px 0 0}
+.hsub{color:var(--sub);max-width:56ch;margin-top:16px;font-size:16px;line-height:1.6}
+
+/* app showcases */
+.app2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(50px,8vw,100px)}
+.app2.flip .txt{order:2}
+.app2 .stage{position:relative;height:clamp(380px,46vw,560px);display:flex;align-items:center;justify-content:center}
+.app2 .glow{position:absolute;width:70%;height:70%;border-radius:50%;filter:blur(90px);opacity:.5}
+.phone{position:absolute;border-radius:26px;overflow:hidden;border:1px solid #ffffff1a;
+  box-shadow:0 30px 70px #000a,0 0 0 1px #0008;background:#0b0b0d}
+.phone img{display:block;width:100%;height:100%;object-fit:cover}
+.app2 .ico{width:60px;height:60px;border-radius:15px;box-shadow:0 10px 30px #0008}
+.app2 .nm{font-size:clamp(30px,4.6vw,48px);font-weight:700;letter-spacing:-.03em;margin:20px 0 0;display:flex;align-items:baseline;gap:12px}
+.app2 .nm span{font-family:Tajawal;font-size:.5em;color:var(--sub);font-weight:700}
+.app2 .desc{color:var(--sub);font-size:16.5px;line-height:1.65;margin-top:16px;max-width:46ch}
+.feat{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.feat span{font-size:13px;color:var(--ink);border:1px solid var(--line);background:#ffffff06;padding:7px 13px;border-radius:999px}
+.alinks{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.al{text-decoration:none;font-size:14px;font-weight:600;padding:12px 20px;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.al.p{color:#07120d}.al.p:hover{transform:translateY(-2px)}
+.al.s{border:1px solid var(--line);color:var(--ink);background:#ffffff06}
+.al.s:hover{border-color:#ffffff24}
+@media(max-width:860px){.app2{grid-template-columns:1fr;gap:10px}.app2.flip .txt{order:0}.app2 .stage{height:460px;margin-top:24px}}
+
+/* skills + timeline */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+@media(max-width:800px){.grid3{grid-template-columns:1fr}}
+.card2{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:26px;transition:border-color .25s,transform .25s}
+.card2:hover{border-color:var(--lineG);transform:translateY(-3px)}
+.card2 .ci{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:20px;
+  background:#c9a24f14;color:var(--gold2);border:1px solid var(--lineG)}
+.card2 h3{margin:16px 0 0;font-size:19px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chips span{font-family:var(--mono);font-size:12px;color:var(--sub);border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+.tl{margin-top:44px;border-left:1px solid var(--lineG);padding-left:28px;display:flex;flex-direction:column;gap:30px}
+.tl .row{position:relative}
+.tl .row::before{content:"";position:absolute;left:-34px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #c9a24f22}
+.tl .yr{font-family:var(--mono);font-size:12px;color:var(--gold2)}
+.tl h3{margin:4px 0 0;font-size:19px}
+.tl .org{color:var(--sub);font-size:14px;margin-top:2px}
+.tl p{color:var(--sub);font-size:14.5px;margin-top:8px;max-width:60ch;line-height:1.6}
+
+/* contact */
+.cta2{border:1px solid var(--lineG);border-radius:28px;padding:clamp(34px,6vw,70px);text-align:center;
+  background:radial-gradient(60% 120% at 50% 0%, #c9a24f12 0%, transparent 70%),var(--panel);margin-top:40px}
+.cta2 h2{font-size:clamp(30px,5vw,56px);letter-spacing:-.03em;line-height:1.04;font-weight:700}
+.cta2 h2 .g{background:linear-gradient(120deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.cta2 p{color:var(--sub);margin-top:16px;font-size:16px}
+.cta2 .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+body.ob footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:40px}
+body.ob footer .in{max-width:1180px;margin:0 auto;padding:30px clamp(20px,5vw,56px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--faint);font-size:13.5px}
+body.ob footer a{color:var(--sub);text-decoration:none}body.ob footer a:hover{color:var(--ink)}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+</style>
 </head>
-<body>
-<div class="bg"><div class="dots"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
-<nav><a class="logo" href="/"><span class="sq">0x</span>0xF8D</a>
-<ul><li><a href="#work">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li></ul>
-<a class="btn w sm" href="#contact">Let's talk</a></nav>
+<body class="ob">
+<div class="atmos"><div class="mesh"></div><div class="ring"></div><div class="grain"></div></div>
 
-<header class="hero"><div class="wrap"><div class="grid">
-<div>
-<a class="chip rv" href="https://apps.apple.com/app/id6843094908"><b>NEW</b>Khatwatak is now on the App Store ↗</a>
-<h1 class="rv">Building <span class="grad">secure,</span><br>beautiful<br>iOS apps.</h1>
-<p class="lead rv">I'm <b>0xF8D</b>, a cybersecurity specialist and iOS developer from Saudi Arabia. I design and ship native apps people use every day, and I test them like an attacker would.</p>
-<div class="cta rv"><a class="btn w" href="#work">See my work ↓</a><a class="btn g" href="#contact"><span class="live"></span>Get in touch</a></div>
-<div class="term rv"><div class="bar"><i></i><i></i><i></i></div><pre id="type"></pre></div>
-</div>
-<div class="stage rv"><div class="phones">
-<div class="phone"><img src="assets/shots/shariya-khuzama.webp" alt="Shariya"></div>
-<div class="phone"><img src="assets/shots/khatwatak-home.webp" alt="Khatwatak"></div>
-</div></div>
-</div></div></header>
+<nav>
+  <a class="logo" href="/"><span class="sq">0x</span>0xF8D</a>
+  <ul>
+    <li><a href="#apps">Apps</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#work">Experience</a></li>
+  </ul>
+  <a class="navcta" href="#contact">Let's talk</a>
+</nav>
 
-<div class="marq"><div class="t"><span>Swift</span><span>SwiftUI</span><span>HealthKit</span><span>WidgetKit</span><span>Live Activities</span><span>Supabase</span><span>PostgreSQL</span><span>Python</span><span>PHP</span><span>JavaScript</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span><span>OWASP Top 10</span><span>Linux</span><span>Git</span><span>GitHub Actions</span><span>Swift</span><span>SwiftUI</span><span>HealthKit</span><span>WidgetKit</span><span>Live Activities</span><span>Supabase</span><span>PostgreSQL</span><span>Python</span><span>PHP</span><span>JavaScript</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span><span>OWASP Top 10</span><span>Linux</span><span>Git</span><span>GitHub Actions</span></div></div>
+<!-- HERO -->
+<header class="shell hero2">
+  <div class="eyebrow rv"><span class="dot"></span> Cybersecurity specialist · iOS developer</div>
+  <h1 class="rv">I build <span class="g">secure,</span> beautiful<br>native apps.</h1>
+  <p class="lead rv">I'm <b>Abdulaziz Alfantoukh</b> — from Saudi Arabia. I design and ship <b>Arabic-first</b> iOS apps that are private by default: no ads, no tracking, offline-first. And I break things to make them safer.</p>
+  <div class="hcta rv">
+    <a class="b1" href="#apps">Explore my apps</a>
+    <a class="b2" href="#contact">Get in touch</a>
+  </div>
+  <div class="hstats rv">
+    <div class="s"><div class="n"><span class="g">3</span></div><div class="l">apps shipped</div></div>
+    <div class="s"><div class="n"><span class="g">100%</span></div><div class="l">private · offline-first</div></div>
+    <div class="s"><div class="n"><span class="g">iOS</span></div><div class="l">SwiftUI · native</div></div>
+    <div class="s"><div class="n"><span class="g">KSA</span></div><div class="l">made in Saudi 🇸🇦</div></div>
+  </div>
+</header>
 
-<section id="work"><div class="wrap">
-<div class="sh rv"><div><div class="k">// selected work</div><h2>Apps I <span class="grad">designed,</span><br>built and shipped.</h2></div><p>Native iOS, Arabic-first, private by default. No ads, no tracking.</p></div>
-<div class="bento">
-<article class="gc app rv">
-<div class="vis" style="--c:#7c5cff"><img src="assets/shots/khatwatak-home.webp" alt="Khatwatak" loading="lazy"><span class="soon">Now on the App Store</span></div>
-<div class="txt"><div class="head"><img src="assets/img/khatwatak.png" alt=""><div><h3>Khatwatak<span>خطوتك</span></h3><div class="kind">Fitness · Social</div></div></div>
-<p class="l">Your step counter — and the arena where you challenge your family and friends.</p><div class="tags"><span>SwiftUI</span><span>HealthKit</span><span>WidgetKit</span><span>Live Activities</span><span>Supabase</span><span>PostgreSQL</span></div>
-<div class="act"><a class="btn w sm" href="khatwatak/">View project ↗</a><a class="btn g sm" href="https://apps.apple.com/app/id6843094908">App Store ↗</a></div></div>
-</article>
-<article class="gc app rv">
-<div class="vis" style="--c:#c9a24f"><img src="assets/shots/shariya-khuzama.webp" alt="Shariya" loading="lazy"></div>
-<div class="txt"><div class="head"><img src="assets/img/baloot.png" alt=""><div><h3>Shariya<span>شيريا</span></h3><div class="kind">Games · Utility</div></div></div>
-<p class="l">A fast, elegant score keeper for Baloot — with live sharing.</p><div class="tags"><span>SwiftUI</span><span>Custom typography</span><span>Theming</span><span>Live share</span></div>
-<div class="act"><a class="btn w sm" href="shariya/">View project ↗</a><a class="btn g sm" href="https://github.com/0xF8D/Shariya/releases/download/latest/Baloot.ipa">Download ↗</a><a class="btn g sm" href="https://github.com/0xF8D/Shariya">Source ↗</a></div></div>
-</article>
-<article class="gc app rv">
-<div class="vis" style="--c:#14c38e"><img src="assets/shots/salati-1.webp" alt="Salati" loading="lazy"></div>
-<div class="txt"><div class="head"><img src="assets/img/salati.png" alt=""><div><h3>Miqat<span>ميقات</span></h3><div class="kind">Lifestyle · Offline</div></div></div>
-<p class="l">مواقيتك وأذكارك — مواقيت الصلاة، القبلة، القرآن، والأذكار بدون إنترنت.</p><div class="tags"><span>SwiftUI</span><span>Core Location</span><span>WidgetKit</span><span>Astronomy math</span><span>Arabic typography</span></div>
-<div class="act"><a class="btn w sm" href="salati/">View project ↗</a><a class="btn g sm" href="https://github.com/0xF8D/Salati/releases/download/latest/Salati.ipa">Download ↗</a><a class="btn g sm" href="https://github.com/0xF8D/Salati">Source ↗</a></div></div>
-</article>
-<div class="gc mini rv"><div class="ic">◆</div><div class="n" data-count="3">3</div><div class="lab">iOS apps shipped end-to-end: design, code, backend and release.</div></div>
-<div class="gc mini rv"><div class="ic">⚑</div><div class="n" data-count="15" data-suf="+">15+</div><div class="lab">Vulnerabilities found &amp; validated on OWASP Juice Shop.</div></div>
-<div class="gc mini rv"><div class="ic">⚡</div><div class="n" data-count="10" data-suf="k+">10k+</div><div class="lab">Biometric records moved automatically by a tool I built.</div></div>
-</div>
-</div></section>
+<!-- APPS -->
+<section id="apps" class="shell sec">
+  <div class="rv"><div class="khead">// selected work</div>
+  <h2 class="htitle">Apps I designed,<br>built & shipped.</h2>
+  <p class="hsub">Every pixel, line of code and server — mine. Native iOS, Arabic-first, private by default.</p></div>
 
-<section id="skills"><div class="wrap">
-<div class="sh rv"><div><div class="k">// toolbox</div><h2>Build it. <span class="grad">Break it.</span><br>Make it better.</h2></div><p>Cybersecurity specialist with a web development diploma (GPA 4.31/5), studying IT security and shipping native iOS apps.</p></div>
-<div class="skills">
-<div class="gc sk rv"><div class="ico">◈</div><h3>Security</h3><div class="tags"><span>Penetration Testing</span><span>Vulnerability Assessment</span><span>OWASP Top 10</span><span>Web App Security</span><span>Network Security</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span></div></div>
-<div class="gc sk rv"><div class="ico">⌘</div><h3>Development</h3><div class="tags"><span>Swift</span><span>SwiftUI</span><span>Python</span><span>PHP</span><span>JavaScript</span><span>HTML/CSS</span><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>Git</span><span>CI/CD</span></div></div>
-<div class="gc sk rv"><div class="ico">◎</div><h3>Systems</h3><div class="tags"><span>Linux</span><span>TCP/IP</span><span>HTTP/HTTPS</span><span>Hardware</span><span>Networking</span><span>Arabic</span><span>English</span></div></div>
-</div>
-</div></section>
+  <!-- Miqat -->
+  <div class="app2 rv">
+    <div class="stage">
+      <div class="glow" style="background:#1fa373;left:10%;top:10%"></div>
+      <div class="phone" style="width:46%;left:8%;top:6%;transform:rotate(-6deg)"><img src="assets/shots/miqat-quran.webp" alt="Miqat Quran"></div>
+      <div class="phone" style="width:48%;right:8%;top:16%;transform:rotate(5deg)"><img src="assets/shots/miqat-qibla.webp" alt="Miqat Qibla"></div>
+      <div class="phone" style="width:50%;left:50%;top:50%;transform:translate(-50%,-50%) rotate(0deg);z-index:3"><img src="assets/shots/miqat-times.webp" alt="Miqat prayer times"></div>
+    </div>
+    <div class="txt">
+      <img class="ico" src="assets/img/salati.png" alt="">
+      <div class="nm">Miqat <span>ميقات</span></div>
+      <p class="desc">Prayer times, qibla, the complete Holy Quran and the adhkar of Hisn al-Muslim — all in your hand, fully offline. With a real adhan, Tafsir, dark mode and English.</p>
+      <div class="feat"><span>Accurate times</span><span>Qibla compass</span><span>Full Quran + Tafsir</span><span>13 adhkar sets</span><span>Lock-screen widget</span></div>
+      <div class="alinks">
+        <a class="al p" style="background:linear-gradient(135deg,#37c194,#1fa373)" href="salati/">View project ↗</a>
+        <a class="al s" href="https://github.com/0xF8D/Salati/releases/download/v1.0/Salati.ipa">Download</a>
+        <a class="al s" href="https://github.com/0xF8D/Salati">Source</a>
+      </div>
+    </div>
+  </div>
 
-<section id="experience"><div class="wrap">
-<div class="two">
-<div>
-<div class="sh rv"><div><div class="k">// experience</div><h2>Where I've been.</h2></div></div>
-<div class="tl">
-<div class="ti now rv"><div class="when">2026 — present</div><h3>Cybersecurity Specialist<span class="badge">NOW</span></h3><div class="org">Information security</div><p>Working full-time in cybersecurity: assessing vulnerabilities, hardening systems and keeping data safe.</p></div>
-<div class="ti rv"><div class="when">2026</div><h3>Customer Service Specialist</h3><div class="org">Hospitality</div><p>Serving 100+ customers daily. Built a Python attendance integration server with a web UI that moved 10,000+ biometric records automatically, with access control, validation and audit logs.</p></div>
-<div class="ti rv"><div class="when">2025</div><h3>Marketing Associate</h3><div class="org">Tech retail</div><p>Grew social reach about 30% and supported a roughly 15% lift in sales.</p></div>
-<div class="ti rv"><div class="when">2024</div><h3>Sales Department</h3><div class="org">Philips</div><p>First-line technical support and a 50% conversion rate on qualified inquiries.</p></div>
-<div class="ti rv"><div class="when">2024</div><h3>IT Intern</h3><div class="org">Government sector</div><p>15+ hardware, software and network incidents resolved weekly; 20+ workstations deployed.</p></div>
-</div>
-</div>
-<div>
-<div class="sh rv"><div><div class="k">// projects</div><h2>Beyond the App Store.</h2></div></div>
-<div class="tl">
-<div class="ti rv"><div class="when">2025 · Web pentest</div><h3>OWASP Juice Shop</h3><p>Validated 15+ vulnerabilities: SQL injection, XSS, IDOR and broken authentication, with Burp Suite and Nmap.</p></div>
-<div class="ti rv"><div class="when">2026 · Python · PHP · JS</div><h3>Attendance Integration</h3><p>Bridged fingerprint devices and an attendance system with access control and integrity checks.</p></div>
-<div class="ti rv"><div class="when">2025 · Web platform</div><h3>Emdad</h3><p>Secure logistics platform with backend APIs for equipment supply, requests and inventory.</p></div>
-<div class="ti rv"><div class="when">2026 · Full-stack</div><h3>Coffee Roastery Store</h3><p>E-commerce storefront with a filterable catalog, accounts, orders and inventory on MySQL.</p></div>
-</div>
-</div>
-</div>
-<div class="sh rv" style="margin:40px 0 20px"><div><div class="k">// certifications</div></div></div>
-<div class="certs rv"><span>eJPTv2</span><span>Huawei HCIA</span><span>IT Essentials</span><span>Java Programming</span><span>Diploma · Web Programming &amp; Development</span><span>B.Sc. IT · Cybersecurity (in progress)</span></div>
-</div></section>
+  <!-- Shariya -->
+  <div class="app2 flip rv">
+    <div class="stage">
+      <div class="glow" style="background:#8366bd;right:10%;top:12%"></div>
+      <div class="phone" style="width:47%;left:9%;top:12%;transform:rotate(-5deg)"><img src="assets/shots/shariya-names.webp" alt="Shariya"></div>
+      <div class="phone" style="width:50%;right:9%;top:6%;transform:rotate(5deg);z-index:3"><img src="assets/shots/shariya-khuzama.webp" alt="Shariya score"></div>
+    </div>
+    <div class="txt">
+      <img class="ico" src="assets/img/baloot.png" alt="">
+      <div class="nm">Shariya <span>شيريا</span></div>
+      <p class="desc">The most elegant Baloot score keeper. Count your "nashra" with a tap, auto-compute multipliers, share the score live so friends follow from anywhere — and even ask Siri the score.</p>
+      <div class="feat"><span>Smart scoring</span><span>Live share</span><span>Siri shortcuts</span><span>3 themes</span><span>Offline</span></div>
+      <div class="alinks">
+        <a class="al p" style="background:linear-gradient(135deg,#b89cf0,#8366bd);color:#120a22" href="shariya/">View project ↗</a>
+        <a class="al s" href="https://github.com/0xF8D/Shariya/releases/download/latest/Baloot.ipa">Download</a>
+        <a class="al s" href="https://github.com/0xF8D/Shariya">Source</a>
+      </div>
+    </div>
+  </div>
 
-<section id="contact" class="contact"><div class="wrap">
-<div class="gc cbox rv"><div class="k mono" style="color:var(--a1);font-size:13px">// contact</div>
-<h2 style="margin-top:14px">Have an idea?<br><span class="grad">Let's build it.</span></h2>
-<p>Collaborations, freelance work, or questions about my apps.</p>
-<div class="mailbox">hello@0xf8d.com<button onclick="copyMail(this)">Copy</button></div>
-<div class="cta" style="justify-content:center"><a class="btn w" href="mailto:hello@0xf8d.com">Send an email ↗</a><a class="btn g" href="https://github.com/0xF8D">GitHub ↗</a></div>
-</div>
-</div></section>
-<footer><div class="wrap"><span>© 2026 0xF8D · Saudi Made 🇸🇦</span><span><a href="https://github.com/0xF8D">GitHub</a> · <a href="mailto:hello@0xf8d.com">hello@0xf8d.com</a></span></div></footer>
+  <!-- Khatwatak -->
+  <div class="app2 rv">
+    <div class="stage">
+      <div class="glow" style="background:#2fb6e6;left:10%;top:12%"></div>
+      <div class="phone" style="width:47%;left:9%;top:12%;transform:rotate(-5deg)"><img src="assets/shots/khatwatak-champions.webp" alt="Khatwatak champions"></div>
+      <div class="phone" style="width:50%;right:9%;top:6%;transform:rotate(5deg);z-index:3"><img src="assets/shots/khatwatak-home.webp" alt="Khatwatak home"></div>
+    </div>
+    <div class="txt">
+      <img class="ico" src="assets/img/khatwatak.png" alt="">
+      <div class="nm">Khatwatak <span>خطوتك</span></div>
+      <p class="desc">A step & fitness companion with a social twist — track steps and water, climb levels, join groups and compete on the champions board. Private, playful and made for the region.</p>
+      <div class="feat"><span>Steps & water</span><span>Groups</span><span>Champions board</span><span>Levels & badges</span><span>Widgets</span></div>
+      <div class="alinks">
+        <a class="al p" style="background:linear-gradient(135deg,#5fd0f5,#2fb6e6);color:#06202b" href="khatwatak/">View project ↗</a>
+        <a class="al s" href="https://apps.apple.com/app/id6843094908">App Store ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="shell sec">
+  <div class="rv"><div class="khead">// toolbox</div>
+  <h2 class="htitle">Build it. Break it.<br>Make it better.</h2>
+  <p class="hsub">Cybersecurity specialist with a web development diploma (GPA 4.31 / 5), studying IT security and shipping native iOS apps end to end.</p></div>
+  <div class="grid3">
+    <div class="card2 rv"><div class="ci">◈</div><h3>Security</h3><div class="chips"><span>Penetration Testing</span><span>Vulnerability Assessment</span><span>OWASP Top 10</span><span>Web App Security</span><span>Network Security</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span></div></div>
+    <div class="card2 rv"><div class="ci">◆</div><h3>Engineering</h3><div class="chips"><span>Swift</span><span>SwiftUI</span><span>WidgetKit</span><span>App Intents</span><span>Supabase</span><span>APNs</span><span>CI/CD</span><span>Git</span></div></div>
+    <div class="card2 rv"><div class="ci">◎</div><h3>Systems</h3><div class="chips"><span>Linux</span><span>TCP/IP</span><span>HTTP/HTTPS</span><span>Hardware</span><span>Networking</span><span>Arabic</span><span>English</span></div></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="work" class="shell sec">
+  <div class="rv"><div class="khead">// experience</div>
+  <h2 class="htitle">Where I've been.</h2></div>
+  <div class="tl">
+    <div class="row rv"><div class="yr">2024 — now</div><h3>Independent iOS Developer</h3><div class="org">Self-employed · Saudi Arabia</div><p>Designing, building and shipping native iOS apps end to end — UI, Swift code, backends and release pipelines. Three apps live: Miqat, Shariya and Khatwatak.</p></div>
+    <div class="row rv"><div class="yr">2024</div><h3>IT Intern</h3><div class="org">Government sector</div><p>Resolved 15+ hardware, software and network incidents weekly; deployed and configured 20+ workstations.</p></div>
+    <div class="row rv"><div class="yr">Education</div><h3>Web Development Diploma</h3><div class="org">GPA 4.31 / 5 · studying IT security</div><p>Foundations in web, systems and security — now focused on application security and native development.</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="shell sec">
+  <div class="cta2 rv">
+    <div class="khead" style="justify-content:center">// contact</div>
+    <h2 style="margin-top:14px">Have an idea?<br><span class="g">Let's build it.</span></h2>
+    <p>Collaborations, freelance work, or a question about one of my apps — I'm one message away.</p>
+    <div class="row">
+      <a class="b1" href="mailto:abdulaziz.fan@outlook.sa">abdulaziz.fan@outlook.sa</a>
+      <a class="b2" href="https://github.com/0xF8D">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="in">
+  <span>© 2026 0xF8D · Abdulaziz Alfantoukh · Saudi Made 🇸🇦</span>
+  <span><a href="https://github.com/0xF8D">GitHub</a> · <a href="mailto:abdulaziz.fan@outlook.sa">Email</a></span>
+</div></footer>
+
 <script>
-const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-document.querySelectorAll('.gc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
-const ph=document.querySelector('.phones');
-if(ph&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{const x=(e.clientX/innerWidth-.5)*16,y=(e.clientY/innerHeight-.5)*-10;ph.style.transform=`rotateY(${x}deg) rotateX(${y}deg)`})}
-document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count,d=el.dataset.dec|0,suf=el.dataset.suf||'';new IntersectionObserver((en,o)=>{if(!en[0].isIntersecting)return;o.disconnect();let s=null;const step=ts=>{s=s||ts;const p=Math.min((ts-s)/1400,1),v=t*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}).observe(el)});
-const term=document.getElementById('type');
-if(term){const L=[['whoami','0xF8D · cybersecurity specialist &amp; iOS developer'],['ls ./apps','<span class="m">khatwatak/  salati/  shariya/</span>'],['nmap -sV my-apps','0 open ports · secure by design <span class="p">✓</span>']];
- const P='<span class="p">~</span> ',NL=String.fromCharCode(10);let done='',i=0;
- const typeLine=()=>{if(i>=L.length){term.innerHTML=done+P+'<span class="cursor"></span>';return}
-  const [c,r]=L[i++];let k=0;
-  const t=()=>{k++;term.innerHTML=done+P+'<span class="c">'+c.slice(0,k)+'</span><span class="cursor"></span>';
-   if(k<c.length)setTimeout(t,55);else{done+=P+'<span class="c">'+c+'</span>'+NL+r+NL;setTimeout(typeLine,500)}};t()};
- setTimeout(typeLine,700)}
-function copyMail(b){navigator.clipboard&&navigator.clipboard.writeText('hello@0xf8d.com');b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1600)}
+// subtle parallax tilt on phone stages
+document.querySelectorAll('.app2 .stage').forEach(st=>{
+  if(!matchMedia('(pointer:fine)').matches)return;
+  st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    st.querySelectorAll('.phone').forEach((p,i)=>{const d=(i+1)*4;p.style.transition='transform .1s';p.style.setProperty('--tx',(x*d)+'px')});
+    st.style.transform=`perspective(1000px) rotateY(${x*4}deg) rotateX(${-y*4}deg)`});
+  st.addEventListener('pointerleave',()=>{st.style.transform='none'});
+});
 </script>
 </body></html>
