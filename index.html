@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>0xF8D — Cybersecurity & iOS Developer</title>
-<meta name="description" content="Abdulaziz Alfantoukh — cybersecurity specialist and iOS developer from Saudi Arabia. Creator of Miqat, Shariya and Khatwatak.">
+<meta name="description" content="0xF8D — eJPTv2-certified cybersecurity specialist and iOS developer from Saudi Arabia. Creator of Miqat, Shariya and Khatwatak.">
 <meta property="og:title" content="0xF8D — Cybersecurity & iOS Developer">
 <meta property="og:description" content="Cybersecurity specialist and iOS developer from Saudi Arabia. Creator of Miqat, Shariya and Khatwatak.">
 <meta property="og:image" content="https://0xf8d.com/assets/img/og.jpg">
@@ -111,6 +111,14 @@ body.ob nav ul a:hover{color:var(--ink)}
 .card2 h3{margin:16px 0 0;font-size:19px}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
 .chips span{font-family:var(--mono);font-size:12px;color:var(--sub);border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+.certrow{display:flex;flex-wrap:wrap;gap:14px;margin-top:44px}
+.cert{flex:1 1 210px;border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:22px;transition:border-color .25s,transform .25s}
+.cert:hover{border-color:var(--lineG);transform:translateY(-3px)}
+.cert b{font-size:19px;display:block;letter-spacing:-.01em}
+.cert span{color:var(--sub);font-size:13px;margin-top:6px;display:block}
+.cert .tag{font-family:var(--mono);font-size:11px;color:var(--gold);margin-top:10px;display:inline-block}
+.hl{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.hl span{font-family:var(--mono);font-size:13px;color:var(--ink);border:1px solid var(--lineG);background:#2fe6ff0f;padding:9px 15px;border-radius:999px}
 .tl{margin-top:44px;border-left:1px solid var(--lineG);padding-left:28px;display:flex;flex-direction:column;gap:30px}
 .tl .row{position:relative}
 .tl .row::before{content:"";position:absolute;left:-34px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #2fe6ff22}
@@ -151,7 +159,7 @@ body.ob footer a{color:var(--sub);text-decoration:none}body.ob footer a:hover{co
 <header class="shell hero2">
   <div class="eyebrow rv"><span class="dot"></span> Cybersecurity specialist · iOS developer</div>
   <h1 class="rv">I build <span class="g">secure,</span> beautiful<br>native apps.</h1>
-  <p class="lead rv">I'm <b>Abdulaziz Alfantoukh</b> — from Saudi Arabia. I design and ship <b>Arabic-first</b> iOS apps that are private by default: no ads, no tracking, offline-first. And I break things to make them safer.</p>
+  <p class="lead rv"><b>eJPTv2-certified</b> cybersecurity specialist and iOS developer from Saudi Arabia. I design and ship <b>Arabic-first</b> apps that are private by default — no ads, no tracking, offline-first — and I break things to make them safer.</p>
   <div class="hcta rv">
     <a class="b1" href="#apps">Explore my apps</a>
     <a class="b2" href="#contact">Get in touch</a>
@@ -174,9 +182,9 @@ body.ob footer a{color:var(--sub);text-decoration:none}body.ob footer a:hover{co
   <div class="app2 rv">
     <div class="stage">
       <div class="glow" style="background:#2fb6e6;left:14%;top:12%"></div>
-      <div class="phone" style="width:46%;left:8%;top:6%;transform:rotate(-6deg)"><img src="assets/shots/khatwatak-champions.webp" alt="Khatwatak champions"></div>
-      <div class="phone" style="width:48%;right:8%;top:16%;transform:rotate(5deg)"><img src="assets/shots/khatwatak-water.webp" alt="Khatwatak water"></div>
-      <div class="phone" style="width:50%;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3"><img src="assets/shots/khatwatak-home.webp" alt="Khatwatak home"></div>
+      <div class="phone" style="width:46%;left:8%;top:6%;transform:rotate(-6deg)"><img src="assets/shots/kh-group.webp" alt="Khatwatak group"></div>
+      <div class="phone" style="width:48%;right:8%;top:16%;transform:rotate(5deg)"><img src="assets/shots/kh-champions.webp" alt="Khatwatak champions"></div>
+      <div class="phone" style="width:50%;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3"><img src="assets/shots/kh-steps.webp" alt="Khatwatak steps"></div>
     </div>
     <div class="txt">
       <img class="ico" src="assets/img/khatwatak.png" alt="">
@@ -237,22 +245,38 @@ body.ob footer a{color:var(--sub);text-decoration:none}body.ob footer a:hover{co
 <section id="skills" class="shell sec">
   <div class="rv"><div class="khead">// toolbox</div>
   <h2 class="htitle">Build it. Break it.<br>Make it better.</h2>
-  <p class="hsub">Cybersecurity specialist with a web development diploma (GPA 4.31 / 5), studying IT security and shipping native iOS apps end to end.</p></div>
+  <p class="hsub">eJPTv2-certified — securing and shipping software end to end, from penetration testing and web-app security to native iOS and full-stack web.</p></div>
   <div class="grid3">
-    <div class="card2 rv"><div class="ci">◈</div><h3>Security</h3><div class="chips"><span>Penetration Testing</span><span>Vulnerability Assessment</span><span>OWASP Top 10</span><span>Web App Security</span><span>Network Security</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span></div></div>
-    <div class="card2 rv"><div class="ci">◆</div><h3>Engineering</h3><div class="chips"><span>Swift</span><span>SwiftUI</span><span>WidgetKit</span><span>App Intents</span><span>Supabase</span><span>APNs</span><span>CI/CD</span><span>Git</span></div></div>
-    <div class="card2 rv"><div class="ci">◎</div><h3>Systems</h3><div class="chips"><span>Linux</span><span>TCP/IP</span><span>HTTP/HTTPS</span><span>Hardware</span><span>Networking</span><span>Arabic</span><span>English</span></div></div>
+    <div class="card2 rv"><div class="ci">◈</div><h3>Security</h3><div class="chips"><span>Penetration Testing</span><span>Vulnerability Assessment</span><span>OWASP Top 10</span><span>SQL Injection</span><span>XSS</span><span>IDOR</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span></div></div>
+    <div class="card2 rv"><div class="ci">◆</div><h3>Development</h3><div class="chips"><span>Swift</span><span>SwiftUI</span><span>Python</span><span>PHP</span><span>JavaScript</span><span>MySQL</span><span>PostgreSQL</span><span>Supabase</span><span>Git</span></div></div>
+    <div class="card2 rv"><div class="ci">◎</div><h3>Systems</h3><div class="chips"><span>Linux</span><span>TCP/IP</span><span>HTTP/HTTPS</span><span>Networking</span><span>Hardware</span><span>Arabic</span><span>English</span></div></div>
   </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs" class="shell sec">
+  <div class="rv"><div class="khead">// credentials</div>
+  <h2 class="htitle">Certified &amp; proven.</h2>
+  <p class="hsub">Hands-on credentials in offensive security and engineering — earned through practical, exam-based training.</p></div>
+  <div class="certrow">
+    <div class="cert rv"><b>eJPTv2</b><span>Junior Penetration Tester — hands-on practical exam</span><span class="tag">// offensive security</span></div>
+    <div class="cert rv"><b>CompTIA Security+</b><span>Core security certification</span><span class="tag">// in progress</span></div>
+    <div class="cert rv"><b>Huawei HCIA</b><span>Certified ICT Associate</span><span class="tag">// networking</span></div>
+    <div class="cert rv"><b>Cisco IT Essentials</b><span>+ Java Programming certificate</span><span class="tag">// foundations</span></div>
+  </div>
+  <div class="hl rv"><span>TryHackMe · 47 rooms completed</span><span>3 iOS apps shipped</span><span>GPA 4.22 &amp; 4.31 / 5</span></div>
 </section>
 
 <!-- EXPERIENCE -->
 <section id="work" class="shell sec">
-  <div class="rv"><div class="khead">// experience</div>
-  <h2 class="htitle">Where I've been.</h2></div>
+  <div class="rv"><div class="khead">// experience &amp; projects</div>
+  <h2 class="htitle">What I've been building.</h2></div>
   <div class="tl">
-    <div class="row rv"><div class="yr">2024 — now</div><h3>Independent iOS Developer</h3><div class="org">Self-employed · Saudi Arabia</div><p>Designing, building and shipping native iOS apps end to end — UI, Swift code, backends and release pipelines. Three apps live: Miqat, Shariya and Khatwatak.</p></div>
-    <div class="row rv"><div class="yr">2024</div><h3>IT Intern</h3><div class="org">Government sector</div><p>Resolved 15+ hardware, software and network incidents weekly; deployed and configured 20+ workstations.</p></div>
-    <div class="row rv"><div class="yr">Education</div><h3>Web Development Diploma</h3><div class="org">GPA 4.31 / 5 · studying IT security</div><p>Foundations in web, systems and security — now focused on application security and native development.</p></div>
+    <div class="row rv"><div class="yr">2026 — now</div><h3>Cybersecurity Specialist</h3><div class="org">IT &amp; security operations</div><p>Monitoring an employee attendance system and the server that collects data from fingerprint devices.</p></div>
+    <div class="row rv"><div class="yr">2024 — now</div><h3>Independent iOS &amp; Web Developer</h3><div class="org">Self-directed</div><p>Designing, building and shipping native iOS apps and full-stack web platforms end to end — UI, code, backends and release pipelines. Three apps live: Miqat, Shariya and Khatwatak.</p></div>
+    <div class="row rv"><div class="yr">Project</div><h3>Attendance Integration System</h3><div class="org">Python · web · security</div><p>A Python server that pulls records from fingerprint devices and prepares reports, plus a web dashboard that has moved 10,000+ records — secured with authentication, input validation, data-integrity checks and logging.</p></div>
+    <div class="row rv"><div class="yr">Project</div><h3>Full-stack e-commerce &amp; a robotics platform</h3><div class="org">PHP · MySQL · GPS</div><p>A real coffee roastery's online store (filterable catalog, accounts, inventory, orders), and a logistics-platform concept for supply robots with GPS tracking and charging status.</p></div>
+    <div class="row rv"><div class="yr">Education</div><h3>BSc Information Technology — Cybersecurity</h3><div class="org">In progress · GPA 4.22 / 5 · Diploma in Web Programming, GPA 4.31 / 5</div><p>Focused on application security and native development.</p></div>
   </div>
 </section>
 
@@ -270,7 +294,7 @@ body.ob footer a{color:var(--sub);text-decoration:none}body.ob footer a:hover{co
 </section>
 
 <footer><div class="in">
-  <span>© 2026 0xF8D · Abdulaziz Alfantoukh · Saudi Made 🇸🇦</span>
+  <span>© 2027 0xF8D · Saudi Made 🇸🇦</span>
   <span><a href="https://github.com/0xF8D">GitHub</a> · <a href="mailto:abdulaziz.fan@outlook.sa">Email</a></span>
 </div></footer>
 
